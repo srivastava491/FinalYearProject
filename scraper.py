@@ -6,10 +6,14 @@ import time
 import logging
 from typing import Set, List
 import json
+import hashlib
+from typing import Optional
 import fitz  # <-- Added for PDF processing
 
 import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+from rag.events import EventBus, PageEvent, PageEventKind
 
 
 # Configure logging
@@ -17,13 +21,15 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 class NITKKRScraper:
-    def __init__(self, base_url="https://nitkkr.ac.in/", max_depth=2, delay=1):
+    def __init__(self, base_url="https://nitkkr.ac.in/", max_depth=2, delay=1,
+                 event_bus: Optional[EventBus] = None):
         self.base_url = base_url
         self.domain = urlparse(base_url).netloc
         self.max_depth = max_depth
         self.delay = delay  # Delay between requests to be respectful
         self.visited = set()
         self.scraped_pages = []
+        self.event_bus = event_bus  # Observer: notified when a page text file is added/changed
         
         # Create directories
         os.makedirs("nitkkr_pages", exist_ok=True)
@@ -147,7 +153,9 @@ class NITKKRScraper:
             filename = filename[:100] + "_truncated"
              
         filepath = f"extracted_text/{filename}.txt"
-        
+
+        previous_hash = self._file_hash(filepath)
+
         with open(filepath, "w", encoding="utf-8") as f:
             f.write(f"URL: {text_data['url']}\n")
             f.write(f"Title: {text_data['title']}\n")
@@ -155,8 +163,28 @@ class NITKKRScraper:
             f.write(f"Word Count: {text_data['word_count']}\n")
             f.write("-" * 50 + "\n")
             f.write(text_data['text'])
-        
+
+        self._publish_page_event(text_data["url"], filepath, previous_hash)
         return filepath
+
+    @staticmethod
+    def _file_hash(filepath: str) -> Optional[str]:
+        """sha256 of a file's bytes, or None if it does not exist."""
+        try:
+            with open(filepath, "rb") as f:
+                return hashlib.sha256(f.read()).hexdigest()
+        except FileNotFoundError:
+            return None
+
+    def _publish_page_event(self, url: str, filepath: str, previous_hash: Optional[str]) -> None:
+        """Announce ADDED/CHANGED pages; unchanged rewrites publish nothing."""
+        if self.event_bus is None:
+            return
+        new_hash = self._file_hash(filepath)
+        if new_hash == previous_hash:
+            return
+        kind = PageEventKind.ADDED if previous_hash is None else PageEventKind.CHANGED
+        self.event_bus.publish(PageEvent(kind=kind, url=url, text_file=filepath, content_hash=new_hash or ""))
     
     def crawl(self, url: str, depth: int = 0) -> None:
         """Recursively crawl NIT KKR pages."""
@@ -272,9 +300,28 @@ class NITKKRScraper:
         logger.info(f"Crawl summary saved to {summary_file}")
 
 
-def main():
-    """Main function to run the scraper."""
-    scraper = NITKKRScraper(max_depth=2, delay=1)
+def main(update_index: bool = False):
+    """Main function to run the scraper.
+
+    With ``update_index=True`` every page that is new or changed is re-embedded into
+    the existing vector store after the crawl (Observer: scraper -> IndexUpdater).
+    """
+    bus = None
+    updater = None
+    if update_index:
+        from vector_embeddings import VectorEmbeddingSystem
+        from rag.indexing import IndexUpdater
+
+        system = VectorEmbeddingSystem()
+        if system.load_vector_store() and system.metadata:
+            bus = EventBus()
+            updater = IndexUpdater(system)
+            updater.attach(bus)
+        else:
+            logger.error("--update-index: no vector store found (run 'python main.py embed' first). "
+                         "Continuing without index updates.")
+
+    scraper = NITKKRScraper(max_depth=2, delay=1, event_bus=bus)
     
     logger.info("Starting NIT KKR website scraping...")
     scraper.crawl(scraper.base_url)
@@ -288,6 +335,10 @@ def main():
     logger.info(f"Total pages crawled: {summary['total_pages']}")
     logger.info(f"Total words extracted: {summary['total_words']}")
     logger.info(f"Average words per page: {summary['average_words_per_page']:.1f}")
+
+    if updater is not None:
+        updated = updater.flush()
+        logger.info(f"Index updated for {updated} new/changed pages.")
 
 
 if __name__ == "__main__":

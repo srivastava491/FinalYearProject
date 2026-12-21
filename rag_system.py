@@ -5,6 +5,12 @@ import logging
 from vector_embeddings import VectorEmbeddingSystem
 from groq_llm import GroqLLMService, create_groq_service
 from config import Config
+from rag.models import ModelRegistry
+from rag.llm.factory import create_llm_provider
+from rag.pipeline.base import Pipeline, PipelineContext
+from rag.pipeline.expander import LLMQueryExpander, NoOpQueryExpander
+from rag.pipeline.retriever import Retriever
+from rag.pipeline.reranker import CrossEncoderReranker, NoOpReranker
 import warnings
 
 # --- NEW IMPORT ---
@@ -35,136 +41,63 @@ class RAGSystem:
         """
         self.vector_store_path = vector_store_path
         self.embedding_system = VectorEmbeddingSystem()
-        self.use_groq = use_groq
-        self.groq_service = None
-        self.reranker = None  # --- NEW: Reranker model
-        
+
         # Load the vector store
         if not self.embedding_system.load_vector_store():
             logger.error("Failed to load vector store. Please generate embeddings first.")
             raise FileNotFoundError("Vector store not found. Run vector_embeddings.py first.")
-        
-        # Initialize Groq LLM service if requested
-        if self.use_groq:
-            try:
-                model = groq_model or Config.GROQ_MODEL
-                self.groq_service = create_groq_service(model=model)
-                if self.groq_service:
-                    logger.info(f"Groq LLM service initialized with model: {model}")
-                else:
-                    logger.warning("Failed to initialize Groq service. Falling back to template-based responses.")
-                    self.use_groq = False
-            except Exception as e:
-                logger.warning(f"Failed to initialize Groq service: {e}. Falling back to template-based responses.")
-                self.use_groq = False
-        
-        # --- NEW: Initialize Reranker ---
-        if RERANKER_AVAILABLE:
-            try:
-                # This is a lightweight but effective reranker
-                self.reranker = CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2')
-                logger.info("Loaded Cross-Encoder reranker model successfully.")
-            except Exception as e:
-                logger.warning(f"Could not load reranker model: {e}. Reranking will be disabled.")
-                self.reranker = None
-        else:
-            logger.warning("sentence-transformers not installed. Reranking will be disabled.")
-        # --- END NEW: Reranker ---
-            
+
+        # Strategy: the provider is Groq when requested and available, else the template.
+        self.llm = create_llm_provider("groq" if use_groq else "template",
+                                       Config, model=groq_model or Config.GROQ_MODEL)
+
+        # Reranker model is loaded once per process via the shared registry.
+        self._reranker_model = ModelRegistry.get_cross_encoder()
+        self._build_pipeline()
+
         logger.info("RAG system initialized successfully")
+
+    # --- compatibility properties (previously plain attributes) ---
+    @property
+    def use_groq(self) -> bool:
+        return self.llm.is_llm_backed
+
+    @property
+    def groq_service(self):
+        return getattr(self.llm, "service", None)
+
+    @property
+    def reranker(self):
+        """The CrossEncoder model, or None when reranking is disabled."""
+        return self._reranker_model
+
+    @reranker.setter
+    def reranker(self, model) -> None:
+        self._reranker_model = model
+        self._build_pipeline()
+
+    def _build_pipeline(self) -> None:
+        """Assemble expander -> retriever -> reranker (Null Objects when disabled)."""
+        self._expander = LLMQueryExpander(self.llm) if self.llm.is_llm_backed else NoOpQueryExpander()
+        self._reranker = CrossEncoderReranker(self._reranker_model) if self._reranker_model else NoOpReranker()
+        self.pipeline = Pipeline([self._expander, Retriever(self.embedding_system), self._reranker])
 
     def generate_query_variations(self, query: str, variation_count: int = 3) -> List[str]:
         """
-        PRE-RETRIEVAL: Multi-Query Expansion powered by Groq (if available).
+        PRE-RETRIEVAL: Multi-Query Expansion powered by the LLM provider.
         Returns a deduplicated list of queries including the original.
         """
-        if not (self.use_groq and self.groq_service):
-            return [query]
+        return self.llm.expand_query(query, variation_count)
 
-        prompt = f"""You are an AI assistant helping to search a university knowledge base.
-Generate {variation_count} different search queries based on the user question below.
-Return ONLY the queries separated by newlines. Do not include numbering or explanations.
-
-User Question: {query}"""
-
-        try:
-            response = self.groq_service.generate_response(prompt, max_tokens=128, temperature=0.7)
-            variations = [line.strip() for line in response.split("\n") if line.strip()]
-
-            deduped: List[str] = []
-            for cand in [query] + variations:
-                if cand not in deduped:
-                    deduped.append(cand)
-                if len(deduped) >= variation_count + 1:
-                    break
-
-            logger.info(f"Generated query variations: {deduped}")
-            return deduped
-        except Exception as e:
-            logger.warning(f"Query expansion failed: {e}. Using original query.")
-            return [query]
-    
     def retrieve_relevant_documents(self, query: str, k: int = 5) -> List[Dict]:
         """
-        Retrieve and rerank relevant documents for a given query using
-        multi-query expansion (pre-retrieval) and optional reranking (post-retrieval).
+        Retrieve and rerank relevant documents for a given query by running the
+        pipeline: query expansion -> vector retrieval -> reranking.
         """
         logger.info(f"Searching for: '{query}'")
+        ctx = self.pipeline.run(PipelineContext(query=query, k=k))
+        return ctx.results
 
-        queries = self.generate_query_variations(query)
-        initial_k = max(20, k * 2)
-        aggregated: Dict[int, Dict] = {}
-
-        for expanded_query in queries:
-            results = self.embedding_system.search(expanded_query, k=initial_k)
-            for result in results:
-                chunk_id = result.get('id')
-                if chunk_id is None:
-                    # Fall back to using hash of chunk text if ID missing
-                    chunk_id = hash(result.get('chunk_text', expanded_query))
-                    result['id'] = chunk_id
-
-                existing = aggregated.get(chunk_id)
-                current_score = result.get('similarity_score', 0.0)
-
-                if not existing or current_score > existing.get('similarity_score', 0.0):
-                    result['matched_query'] = expanded_query
-                    aggregated[chunk_id] = result
-
-        results = list(aggregated.values())
-
-        if not results:
-            logger.info("Found 0 chunks.")
-            return []
-            
-        if self.reranker:
-            logger.info(f"Reranking {len(results)} candidates...")
-            
-            pairs = [(query, result['chunk_text']) for result in results]
-            
-            try:
-                scores = self.reranker.predict(pairs)
-                
-                for i, result in enumerate(results):
-                    result['rerank_score'] = scores[i]
-                    
-                results.sort(key=lambda x: x['rerank_score'], reverse=True)
-                
-                final_results = results[:k]
-                logger.info(f"Found {len(final_results)} reranked results.")
-                
-                for res in final_results:
-                    res['similarity_score'] = res.get('rerank_score', res.get('similarity_score', 0))
-                    
-                return final_results
-                
-            except Exception as e:
-                logger.warning(f"Reranking failed: {e}. Falling back to similarity scores.")
-                return results[:k]
-            
-        logger.info(f"Found {len(results)} results (no reranking).")
-        return results[:k]
-    
     def format_context(self, results: List[Dict]) -> str:
         """
         Format retrieved documents into a context string.
@@ -202,7 +135,7 @@ User Question: {query}"""
     def generate_response(self, query: str, context: str) -> str:
         """
         Generate a response using the retrieved context.
-        Uses Groq LLM if available, otherwise falls back to template-based generation.
+        Delegates to the configured LLMProvider (Groq or the template fallback).
         
         Args:
             query: User query
@@ -214,39 +147,8 @@ User Question: {query}"""
         if "No relevant information found" in context:
             return f"I couldn't find specific information about '{query}' in the NIT Kurukshetra website. Please try rephrasing your question or ask about different topics like academics, admissions, departments, or facilities."
         
-        # Use Groq LLM if available
-        if self.use_groq and self.groq_service:
-            try:
-                return self.groq_service.generate_rag_response(query, context, max_tokens=Config.MAX_RESPONSE_TOKENS)
-            except Exception as e:
-                logger.warning(f"Groq LLM generation failed: {e}. Falling back to template-based response.")
-        
-        # Fallback to template-based response
-        response = f"Based on the information from NIT Kurukshetra's website, here's what I found regarding '{query}':\n\n"
-        
-        # Extract key information from context
-        sources = context.split("[Source")
-        relevant_info = []
-        
-        for source in sources[1:]:  # Skip the first empty split
-            lines = source.strip().split('\n')
-            content_line = None
-            for line in lines:
-                if line.startswith("Content:"):
-                    content_line = line.replace("Content:", "").strip()
-                    break
-            if content_line and len(content_line) > 20:  # Only include substantial content
-                relevant_info.append(content_line)
-        
-        # Combine relevant information
-        if relevant_info:
-            response += "\n".join(f"• {info}" for info in relevant_info[:3])  # Limit to top 3 points
-            response += "\n\nFor more detailed information, you can visit the official NIT Kurukshetra website."
-        else:
-            response += "The retrieved information appears to be limited. Please try a more specific query or check the official website for comprehensive details."
-        
-        return response
-    
+        return self.llm.generate_answer(query, context, Config.MAX_RESPONSE_TOKENS)
+
     def answer_query(self, query: str, k: int = 10) -> Dict:
         """
         Answer a user query using the RAG system.
@@ -314,12 +216,12 @@ User Question: {query}"""
         """Get statistics about the RAG system."""
         stats = self.embedding_system.get_stats()
         
-        # Add Groq LLM information
+        # Add LLM provider and reranker information
         stats.update({
-            "groq_enabled": self.use_groq,
-            "groq_model": self.groq_service.model if self.groq_service else None,
-            "groq_available": self.groq_service is not None,
-            "reranker_enabled": self.reranker is not None  # --- NEW STAT ---
+            "groq_enabled": self.llm.is_llm_backed,
+            "groq_model": self.llm.model if self.llm.is_llm_backed else None,
+            "groq_available": self.llm.is_llm_backed,
+            "reranker_enabled": self._reranker.enabled
         })
         
         return stats
@@ -338,12 +240,12 @@ User Question: {query}"""
         print("\nType 'quit' or 'exit' to stop.")
         
         # Show system status
-        if self.use_groq and self.groq_service:
-            print(f"🧠 Powered by Groq LLM ({self.groq_service.model})")
+        if self.llm.is_llm_backed:
+            print(f"🧠 Powered by Groq LLM ({self.llm.model})")
         else:
             print("📝 Using template-based responses")
         
-        if self.reranker:  # --- NEW STATUS ---
+        if self._reranker.enabled:
             print("✨ Reranking enabled (for better accuracy)")
         else:
             print("⚠️  Reranking disabled (falling back to standard search)")

@@ -30,7 +30,11 @@ class Config:
         "llama-3.1-8b-instant",
         "llama-3.1-70b-versatile", 
         "mixtral-8x7b-32768",
-        "gemma2-9b-it"
+        "gemma2-9b-it",
+        # Chat models listed by the Groq API for the current key (2026-12-21)
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-120b",
+        "qwen/qwen3.8-27b",
     ]
     
     @classmethod
