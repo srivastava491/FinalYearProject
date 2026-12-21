@@ -44,10 +44,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="NIT Kurukshetra RAG System")
     parser.add_argument("command", choices=["scrape", "embed", "rag", "full", "stats", "update"], help="Command to run")
     parser.add_argument("file", nargs="?", help="File path for update command")
+    parser.add_argument("--update-index", action="store_true",
+                        help="With 'scrape': re-embed new/changed pages into the existing vector store")
     args = parser.parse_args()
 
     if args.command == "scrape":
-        scraper_main()
+        scraper_main(update_index=args.update_index)
         return 0
 
     if args.command == "embed":

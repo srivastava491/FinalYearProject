@@ -170,8 +170,14 @@ class VectorEmbeddingSystem:
 
         logger.info(f"Generated {len(all_ids)} chunks total.")
 
-    def update_document(self, source_file_path: str) -> bool:
-        """Atomically update the embeddings for a single document."""
+    def update_document(self, source_file_path: str, save: bool = True) -> bool:
+        """Update the embeddings for a single document.
+
+        Old chunks are soft-deleted: their metadata is dropped and ``search`` skips
+        vectors without metadata (FAISS HNSW indexes cannot remove ids). Stale vectors
+        are compacted by the next full ``embed``. Pass ``save=False`` to batch several
+        updates and call ``save_vector_store()`` once.
+        """
         logger.info(f"🔄 Updating document: {source_file_path}")
         path_obj = Path(source_file_path)
 
@@ -181,8 +187,6 @@ class VectorEmbeddingSystem:
 
         old_ids = self.manifest.get(str(path_obj), [])
         if old_ids:
-            if FAISS_AVAILABLE and self.index is not None:
-                self.index.remove_ids(np.array(old_ids, dtype=np.int64))
             for cid in old_ids:
                 self.metadata.pop(cid, None)
             logger.info(f"Removed {len(old_ids)} old chunks.")
@@ -222,7 +226,8 @@ class VectorEmbeddingSystem:
             self.index.add_with_ids(np.array(new_embeddings), np.array(new_ids, dtype=np.int64))
 
         logger.info(f"Added {len(new_ids)} new chunks.")
-        self.save_vector_store()
+        if save:
+            self.save_vector_store()
         return True
 
     def save_vector_store(self) -> None:
@@ -284,12 +289,18 @@ class VectorEmbeddingSystem:
 
         query_embedding = self.model.encode(query).astype("float32").reshape(1, -1)
         
+        # Soft-deleted vectors (see update_document) still sit in the index: over-fetch
+        # by their number so k live results can still be returned.
+        total = int(getattr(self.index, "ntotal", 0))
+        stale = max(0, total - len(self.metadata))
+        fetch_k = min(k + stale, total) if stale and total else k
+
         # Optimize efSearch for HNSW if using IndexHNSWFlat
         if hasattr(self.index, 'hnsw') and hasattr(self.index.hnsw, 'efSearch'):
             # Set efSearch to be at least k, but not too large
-            self.index.hnsw.efSearch = max(k * 2, 50)
+            self.index.hnsw.efSearch = max(fetch_k * 2, 50)
         
-        scores, indices = self.index.search(query_embedding, k)
+        scores, indices = self.index.search(query_embedding, fetch_k)
 
         results: List[Dict] = []
         for score, idx in zip(scores[0], indices[0]):
@@ -301,6 +312,8 @@ class VectorEmbeddingSystem:
             item = metadata.copy()
             item["similarity_score"] = 1.0 / (1.0 + float(score))
             results.append(item)
+            if len(results) >= k:
+                break
 
         return results
 
