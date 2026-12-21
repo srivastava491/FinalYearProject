@@ -1,0 +1,12 @@
+[
+  {"id": 1, "query": "What is the fee structure for B.Tech 2025-29?",
+   "expect_url": "https://nitkkr.ac.in/fee-structure/", "expect_text": null},
+  {"id": 2, "query": "What are the placement statistics for the 2024-25 academic session?",
+   "expect_url": "https://nitkkr.ac.in/placement-statistics/", "expect_text": null},
+  {"id": 3, "query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+   "expect_url": "https://nitkkr.ac.in/nirf/", "expect_text": "85st"},
+  {"id": 4, "query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+   "expect_url": "https://nitkkr.ac.in/about-us/", "expect_text": "1987"},
+  {"id": 5, "query": "When was the Central Library set up?",
+   "expect_url": "https://nitkkr.ac.in/library/", "expect_text": "1965"}
+]

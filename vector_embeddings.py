@@ -47,7 +47,7 @@ class VectorEmbeddingSystem:
             # Using IndexHNSWFlat for faster approximate search
             # M=32: number of bi-directional links (higher = more accurate but slower)
             # ef_construction=200: size of candidate list during construction
-            base_index = faiss.IndexHNSWFlat(self.dimension, M=32)
+            base_index = faiss.IndexHNSWFlat(self.dimension, 32)
             base_index.hnsw.efConstruction = 200
             base_index.hnsw.efSearch = 50  # size of candidate list during search
             self.index = faiss.IndexIDMap(base_index)
@@ -127,7 +127,7 @@ class VectorEmbeddingSystem:
         else:
             if FAISS_AVAILABLE:
                 # Using IndexHNSWFlat for faster approximate search
-                base_index = faiss.IndexHNSWFlat(self.dimension, M=32)
+                base_index = faiss.IndexHNSWFlat(self.dimension, 32)
                 base_index.hnsw.efConstruction = 200
                 base_index.hnsw.efSearch = 50
                 self.index = faiss.IndexIDMap(base_index)

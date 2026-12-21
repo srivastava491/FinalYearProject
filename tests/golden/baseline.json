@@ -1,0 +1,998 @@
+{
+  "commit_note": "captured before design-pattern refactor",
+  "stats_A": {
+    "total_chunks": 9736,
+    "unique_documents": 1327,
+    "total_words": 1070948,
+    "average_chunk_length": 109.9987674609696,
+    "next_chunk_id": 9736,
+    "model_name": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "groq_enabled": false,
+    "groq_model": null,
+    "groq_available": false,
+    "reranker_enabled": true
+  },
+  "mode_A": [
+    {
+      "id": 1,
+      "query": "What is the fee structure for B.Tech 2025-29?",
+      "retrieved": [
+        {
+          "id": 787,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Fee Structure – National Institute of Technology, Kurukshetra Fee Structure Fee structure for Admission (Academic Year 2025–26) Fee Structure for B.Arch. 2025-30 Fee Structure for B.Arch. DASA-CIWG-MEA-ICCR 2025-30 Fee Structure for B.Tech. 2025-29 Fee Structure for B.Tech. DASA (SAARC)Study in India .(SAARC)MEA (Nepal Scholarship Scheme) 2025-29 Fee Structure for B.Tech. DASA(NON-SAARC) Study in India (NON-SAARC) 2025-29 Fee Structure for B.Tech. DASA-CIWG-MEA-ICCR 2025-29 Fee Structure for Integrated Course 2025-30 Fee Structure for Integrated Course DASA-CIWG-MEA-ICCR 2025-30 Fee Structure for M.Sc. 2025-27 Fee Structure for M.Tech. 2025-27 Fee Structure for M.Tech. DASA-CIWG-MEA-ICCR 2025-27 Fee Structure for MBA 2025-27 Fee Structure for MBA Sponsored Category for the AY 2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 8.104802131652832,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?",
+          "rerank_score": 8.104802131652832
+        },
+        {
+          "id": 789,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc.: Physics,Chemistry & Mathematics (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (General,OBC & EWS) Fee Structure for M.Tech. (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (Sponsored Students) PhD fee structure 2024-25 Fee Structure & Notification regarding Fee Payment Link for Even Semester 2023-24 Notification of Fee Payment link for Even Semester 2023-24 Fee Structure & Notification regarding Fee Payment Link for Odd Semester 2023-24 PhD Fee Structure for Scholars Enrolled in Even Sem of AY 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 7.715936183929443,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?",
+          "rerank_score": 7.715936183929443
+        },
+        {
+          "id": 788,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure for Admission (Academic Year 2024–25) PG fee structure for DASA-CIWG, ICCR, MEA UG-PG FEE STRUCTURES FOR DASA-CIWG, MEA, ICCR B. Tech. Fees Structure (2024-28) Batch B. Arch. Fees Structure (2024-29) Batch M. Tech. Integrated Fee Structure for (2024-29) Batch Fee Structure for MBA (2024-26) (Regular Students) Fee Structure for MBA (2024-26) Sponsored Category Fee Structure for MCA (2024-27) (Self Finance Students) Fee Structure for MCA (2024-27) (Regular Students) M. Tech. Integrated Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 6.7020039558410645,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?",
+          "rerank_score": 6.7020039558410645
+        },
+        {
+          "id": 791,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Between 01 lakh to 05 Lakh(including exact 1 & 5 lakh) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Greater than 05 Lakh) Fee Structure for MCA (2023-26) (Regular Students) Click here to browse archived Fee Structure notices.",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 6.209776878356934,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?",
+          "rerank_score": 6.209776878356934
+        },
+        {
+          "id": 4100,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+          "title": "FINAL HANDBOOK 2023-2024.docx",
+          "chunk_text": "KURUKSHETRA 42 Academic Prizes B.Tech 44 44 44 44 176 Rs. 250/- by way of Technical books and in cash to the passed out students. Total 2471 NIT KURUKSHETRA 43 FEES AND EXPENSES Fee structure for B.Tech.students admitting in academic session 2023-24 B.Tech.(Academic Year 2023-24) Particulars of Fees (Rs.) 1st Sem (Greate r than 5 lakh) 1st Sem (Betwee n 1 to 5 Lakh) 1st Sem (Below 1 lakh and all SC/ST and PWD) Tuition Fee (per sem) 62500 20833 0 Student Activity Fee (per sem.) 3300 3300 3300 Instt. Dev. Fund (per sem) 3300 3300 3300 Skill Dev. & Edu. Tour (per sem) 800 800 800 Examinational Fee (per sem) 1500 1500 1500 Medical Insurance (per year) 800 800",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_01_FINAL-HANDBOOK-2023-2024.pdf.txt",
+          "similarity_score": 5.171969413757324,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?",
+          "rerank_score": 5.171969413757324
+        }
+      ],
+      "answer": {
+        "query": "What is the fee structure for B.Tech 2025-29?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'What is the fee structure for B.Tech 2025-29?':\n\n• Fee Structure – National Institute of Technology, Kurukshetra Fee Structure Fee structure for Admission (Academic Year 2025–26) Fee Structure for B.Arch. 2025-30 Fee Structure for B.Arch. DASA-CIWG-MEA-ICCR 2025-30 Fee Structure for B.Tech. 2025-29 Fee Structure for B.Tech. DASA (SAARC)Study in India .(SAARC)MEA (Nepal Scholarship Scheme) 2025-29 Fee Structure for B.Tech. DASA(NON-SAARC) Study in India (NON-SAARC) 2025-29 Fee Structure for B.Tech. DASA-CIWG-MEA-ICCR 2025-29 Fee Structure for Integrated Course 2025-30 Fee Structure for Integrated Course DASA-CIWG-MEA-ICCR 2025-30 Fee Structure for M.Sc. 2025-27 Fee Structure for M.Tech. 2025-27 Fee Structure for M.Tech. DASA-CIWG-MEA-ICCR 2025-27 Fee Structure for MBA 2025-27 Fee Structure for MBA Sponsored Category for the AY 2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA\n• Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc.: Physics,Chemistry & Mathematics (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (General,OBC & EWS) Fee Structure for M.Tech. (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (Sponsored Students) PhD fee structure 2024-25 Fee Structure & Notification regarding Fee Payment Link for Even Semester 2023-24 Notification of Fee Payment link for Even Semester 2023-24 Fee Structure & Notification regarding Fee Payment Link for Odd Semester 2023-24 PhD Fee Structure for Scholars Enrolled in Even Sem of AY 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD\n• 2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure for Admission (Academic Year 2024–25) PG fee structure for DASA-CIWG, ICCR, MEA UG-PG FEE STRUCTURES FOR DASA-CIWG, MEA, ICCR B. Tech. Fees Structure (2024-28) Batch B. Arch. Fees Structure (2024-29) Batch M. Tech. Integrated Fee Structure for (2024-29) Batch Fee Structure for MBA (2024-26) (Regular Students) Fee Structure for MBA (2024-26) Sponsored Category Fee Structure for MCA (2024-27) (Self Finance Students) Fee Structure for MCA (2024-27) (Regular Students) M. Tech. Integrated Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 8.104802131652832,
+            "score_type": "rerank",
+            "content_preview": "Fee Structure – National Institute of Technology, Kurukshetra Fee Structure Fee structure for Admission (Academic Year 2025–26) Fee Structure for B.Arch. 2025-30 Fee Structure for B.Arch. DASA-CIWG-ME..."
+          },
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 7.715936183929443,
+            "score_type": "rerank",
+            "content_preview": "Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc..."
+          },
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 6.7020039558410645,
+            "score_type": "rerank",
+            "content_preview": "2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure..."
+          },
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 6.209776878356934,
+            "score_type": "rerank",
+            "content_preview": "M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2..."
+          },
+          {
+            "title": "FINAL HANDBOOK 2023-2024.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+            "score": 5.171969413757324,
+            "score_type": "rerank",
+            "content_preview": "KURUKSHETRA 42 Academic Prizes B.Tech 44 44 44 44 176 Rs. 250/- by way of Technical books and in cash to the passed out students. Total 2471 NIT KURUKSHETRA 43 FEES AND EXPENSES Fee structure for B.Te..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRerank Score: 8.105\nContent: Fee Structure – National Institute of Technology, Kurukshetra Fee Structure Fee structure for Admission (Academic Year 2025–26) Fee Structure for B.Arch. 2025-30 Fee Structure for B.Arch. DASA-CIWG-MEA-ICCR 2025-30 Fee Structure for B.Tech. 2025-29 Fee Structure for B.Tech. DASA (SAARC)Study in India .(SAARC)MEA (Nepal Scholarship Scheme) 2025-29 Fee Structure for B.Tech. DASA(NON-SAARC) Study in India (NON-SAARC) 2025-29 Fee Structure for B.Tech. DASA-CIWG-MEA-ICCR 2025-29 Fee Structure for Integrated Course 2025-30 Fee Structure for Integrated Course DASA-CIWG-MEA-ICCR 2025-30 Fee Structure for M.Sc. 2025-27 Fee Structure for M.Tech. 2025-27 Fee Structure for M.Tech. DASA-CIWG-MEA-ICCR 2025-27 Fee Structure for MBA 2025-27 Fee Structure for MBA Sponsored Category for the AY 2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA\n--------------------------------------------------\n\n[Source 2]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRerank Score: 7.716\nContent: Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc.: Physics,Chemistry & Mathematics (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (General,OBC & EWS) Fee Structure for M.Tech. (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (Sponsored Students) PhD fee structure 2024-25 Fee Structure & Notification regarding Fee Payment Link for Even Semester 2023-24 Notification of Fee Payment link for Even Semester 2023-24 Fee Structure & Notification regarding Fee Payment Link for Odd Semester 2023-24 PhD Fee Structure for Scholars Enrolled in Even Sem of AY 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD\n--------------------------------------------------\n\n[Source 3]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRerank Score: 6.702\nContent: 2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure for Admission (Academic Year 2024–25) PG fee structure for DASA-CIWG, ICCR, MEA UG-PG FEE STRUCTURES FOR DASA-CIWG, MEA, ICCR B. Tech. Fees Structure (2024-28) Batch B. Arch. Fees Structure (2024-29) Batch M. Tech. Integrated Fee Structure for (2024-29) Batch Fee Structure for MBA (2024-26) (Regular Students) Fee Structure for MBA (2024-26) Sponsored Category Fee Structure for MCA (2024-27) (Self Finance Students) Fee Structure for MCA (2024-27) (Regular Students) M. Tech. Integrated Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee\n--------------------------------------------------\n\n[Source 4]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRerank Score: 6.210\nContent: M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Between 01 lakh to 05 Lakh(including exact 1 & 5 lakh) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Greater than 05 Lakh) Fee Structure for MCA (2023-26) (Regular Students) Click here to browse archived Fee Structure notices.\n--------------------------------------------------\n\n[Source 5]\nTitle: FINAL HANDBOOK 2023-2024.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf\nRerank Score: 5.172\nContent: KURUKSHETRA 42 Academic Prizes B.Tech 44 44 44 44 176 Rs. 250/- by way of Technical books and in cash to the passed out students. Total 2471 NIT KURUKSHETRA 43 FEES AND EXPENSES Fee structure for B.Tech.students admitting in academic session 2023-24 B.Tech.(Academic Year 2023-24) Particulars of Fees (Rs.) 1st Sem (Greate r than 5 lakh) 1st Sem (Betwee n 1 to 5 Lakh) 1st Sem (Below 1 lakh and all SC/ST and PWD) Tuition Fee (per sem) 62500 20833 0 Student Activity Fee (per sem.) 3300 3300 3300 Instt. Dev. Fund (per sem) 3300 3300 3300 Skill Dev. & Edu. Tour (per sem) 800 800 800 Examinational Fee (per sem) 1500 1500 1500 Medical Insurance (per year) 800 800\n--------------------------------------------------\n"
+    },
+    {
+      "id": 2,
+      "query": "What are the placement statistics for the 2024-25 academic session?",
+      "retrieved": [
+        {
+          "id": 2927,
+          "url": "https://nitkkr.ac.in/placement-statistics/",
+          "title": "Placement Statistics – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic Session 2020-21 FN Academic-Session-2019-20 FN Academic Session 2018-19 FN Academic Session 2018_19 Academic Session 2017_18 Academic Session 2017-18 FN Academic Session 2016_17",
+          "source_file": "extracted_text\\_placement-statistics_.txt",
+          "similarity_score": 7.814205646514893,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?",
+          "rerank_score": 7.814205646514893
+        },
+        {
+          "id": 137,
+          "url": "https://nitkkr.ac.in/academic-notifications/",
+          "title": "Acad. Notices – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Revised Attendance Rules as per UG & PG Regulations for appearing in the End Semester Examination from Academic Year 2024-25 onwards Re-Appear Cut list of PG External Examinations (Nov-Dec, 2024 Phase-III) Notification Regarding Suspension of Classes on 7th November, 2024 Extension of all 1st year classes up to 18.11.2024 Reappear cut list of PG Internal Examination Nov-Dec, 2024 (Phase-II) Re-Appear Cut list of PG Internal Examinations (Nov-Dec, 2024) Phase-I Revised Notification and time slots for Mid Semester Exam-II for NovDec-2024 Examination Session Notification and time slots for Mid Semester Exam-II for NovDec-2024 Examination Session Notification Regarding End Semester Examination for NovDec-2024 examination session for reappear examineesGoogle Form Link Notification for Re-evaluation Revised Provisional Roll Sheet of B.Tech.-2024 Batch 1st Semester",
+          "source_file": "extracted_text\\_academic-notifications_.txt",
+          "similarity_score": 0.9642990231513977,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?",
+          "rerank_score": 0.9642990231513977
+        },
+        {
+          "id": 7565,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+          "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+          "chunk_text": "Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skills for Entrepreneurship and Professional Development (ABCS-2024) during March 04-08, 2024 for the students. Campus Placement The T&P Cell of the Institute liaises with various industrial establishments and corporate houses to facilitate recruitment of graduating students. Placement record of the institute is remarkable. Leading National, International Organizations and PSU’s like BPCL, EIL, BEML visited the institution for placement. Major recruiters are Microsoft India, Google, Adobe Systems, Salesforce, Expedia Group, Winzo Games, Texas Instrumentation, SAP labs, Wells Fargo Synopsys, Brahmos Aerospace, American Express and many more. In the current academic year 2023-2024, till now more",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_12_Handbook-of-Information-2024-25.pdf.txt",
+          "similarity_score": 0.6783469915390015,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?",
+          "rerank_score": 0.6783469915390015
+        },
+        {
+          "id": 6418,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/10/Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf",
+          "title": "Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf",
+          "chunk_text": "INSTITUTE FELLOWSHIP SEATS FOR EVEN SEMESTER OF ACADEMIC YEAR 2024-25 PH.D. INSTITUTE FELLOWSHIP SEAT MATRIX FOR ODD SEM OF AY 2024-25 Sr. No. Among all Departments/Schools Gen Gen (PWD) EWS EWS (PWD) OBC (NCL) OBC SC SC (PWD) ST ST Total (PWD) (PWD) 1 10 2 7 0 13 1 6 1 6 0 46 In addition to these seats, applications are also invited for Part-Time Ph.D. seats, Visvesvaraya Fellowship Scheme, Full-Time Ph.D. seats on CSIR-UGC-JRF etc. fellowship scheme or under any Full-Time Ph.D. seats in project fellowship (on minimum two-year fellowship). Such seats are variable in number depending on the availability of the supervisors’ slots of the concerned department/school for the Academic Year 2024-25. Reservation: Government of India reservation",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_10_Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf.txt",
+          "similarity_score": 0.5554516911506653,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?",
+          "rerank_score": 0.5554516911506653
+        },
+        {
+          "id": 2835,
+          "url": "https://nitkkr.ac.in/notification-notices/",
+          "title": "Notification/Notices – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Notification/Notices – National Institute of Technology, Kurukshetra Notification/Notices General Notices 06-11-2025 Core Committee Members of Student Council 2025-26 Applications Invitation for RECK-66 Alumni Scholarships Nomination of Ph.D. Scholars for Students’ Council 2025-26 Notification for Guided Tour Schedule for Induction Programme to be held on 30.08.2025 & 31.08.2025 Orientation and Induction Programme full schedule from 25.08.2025 to 04.09.2025 Schedule Sequence of Visit to the Academic Area & Central Facilities Regarding Selected Best All rounder students (Boys ,Girls, PwBD) The Students’ Council has five seats of Ph.D research scholars Induction & Orientation Schedule of B.Tech. 2024 Batch Induction Programme of B.Tech. 2024 Batch at Hostel Common Rooms from 17.08.2024 to 19.08.2024 Grouped Guided Induction Schedule of B.Tech. 2024 at Teaching Departments and",
+          "source_file": "extracted_text\\_notification-notices_.txt",
+          "similarity_score": -0.27458080649375916,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?",
+          "rerank_score": -0.27458080649375916
+        }
+      ],
+      "answer": {
+        "query": "What are the placement statistics for the 2024-25 academic session?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'What are the placement statistics for the 2024-25 academic session?':\n\n• Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic Session 2020-21 FN Academic-Session-2019-20 FN Academic Session 2018-19 FN Academic Session 2018_19 Academic Session 2017_18 Academic Session 2017-18 FN Academic Session 2016_17\n• Revised Attendance Rules as per UG & PG Regulations for appearing in the End Semester Examination from Academic Year 2024-25 onwards Re-Appear Cut list of PG External Examinations (Nov-Dec, 2024 Phase-III) Notification Regarding Suspension of Classes on 7th November, 2024 Extension of all 1st year classes up to 18.11.2024 Reappear cut list of PG Internal Examination Nov-Dec, 2024 (Phase-II) Re-Appear Cut list of PG Internal Examinations (Nov-Dec, 2024) Phase-I Revised Notification and time slots for Mid Semester Exam-II for NovDec-2024 Examination Session Notification and time slots for Mid Semester Exam-II for NovDec-2024 Examination Session Notification Regarding End Semester Examination for NovDec-2024 examination session for reappear examineesGoogle Form Link Notification for Re-evaluation Revised Provisional Roll Sheet of B.Tech.-2024 Batch 1st Semester\n• Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skills for Entrepreneurship and Professional Development (ABCS-2024) during March 04-08, 2024 for the students. Campus Placement The T&P Cell of the Institute liaises with various industrial establishments and corporate houses to facilitate recruitment of graduating students. Placement record of the institute is remarkable. Leading National, International Organizations and PSU’s like BPCL, EIL, BEML visited the institution for placement. Major recruiters are Microsoft India, Google, Adobe Systems, Salesforce, Expedia Group, Winzo Games, Texas Instrumentation, SAP labs, Wells Fargo Synopsys, Brahmos Aerospace, American Express and many more. In the current academic year 2023-2024, till now more\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Placement Statistics – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/placement-statistics/",
+            "score": 7.814205646514893,
+            "score_type": "rerank",
+            "content_preview": "Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic S..."
+          },
+          {
+            "title": "Acad. Notices – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/academic-notifications/",
+            "score": 0.9642990231513977,
+            "score_type": "rerank",
+            "content_preview": "Revised Attendance Rules as per UG & PG Regulations for appearing in the End Semester Examination from Academic Year 2024-25 onwards Re-Appear Cut list of PG External Examinations (Nov-Dec, 2024 Phase..."
+          },
+          {
+            "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+            "score": 0.6783469915390015,
+            "score_type": "rerank",
+            "content_preview": "Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skill..."
+          },
+          {
+            "title": "Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/10/Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf",
+            "score": 0.5554516911506653,
+            "score_type": "rerank",
+            "content_preview": "INSTITUTE FELLOWSHIP SEATS FOR EVEN SEMESTER OF ACADEMIC YEAR 2024-25 PH.D. INSTITUTE FELLOWSHIP SEAT MATRIX FOR ODD SEM OF AY 2024-25 Sr. No. Among all Departments/Schools Gen Gen (PWD) EWS EWS (PWD)..."
+          },
+          {
+            "title": "Notification/Notices – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/notification-notices/",
+            "score": -0.27458080649375916,
+            "score_type": "rerank",
+            "content_preview": "Notification/Notices – National Institute of Technology, Kurukshetra Notification/Notices General Notices 06-11-2025 Core Committee Members of Student Council 2025-26 Applications Invitation for RECK-..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Placement Statistics – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/placement-statistics/\nRerank Score: 7.814\nContent: Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic Session 2020-21 FN Academic-Session-2019-20 FN Academic Session 2018-19 FN Academic Session 2018_19 Academic Session 2017_18 Academic Session 2017-18 FN Academic Session 2016_17\n--------------------------------------------------\n\n[Source 2]\nTitle: Acad. Notices – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/academic-notifications/\nRerank Score: 0.964\nContent: Revised Attendance Rules as per UG & PG Regulations for appearing in the End Semester Examination from Academic Year 2024-25 onwards Re-Appear Cut list of PG External Examinations (Nov-Dec, 2024 Phase-III) Notification Regarding Suspension of Classes on 7th November, 2024 Extension of all 1st year classes up to 18.11.2024 Reappear cut list of PG Internal Examination Nov-Dec, 2024 (Phase-II) Re-Appear Cut list of PG Internal Examinations (Nov-Dec, 2024) Phase-I Revised Notification and time slots for Mid Semester Exam-II for NovDec-2024 Examination Session Notification and time slots for Mid Semester Exam-II for NovDec-2024 Examination Session Notification Regarding End Semester Examination for NovDec-2024 examination session for reappear examineesGoogle Form Link Notification for Re-evaluation Revised Provisional Roll Sheet of B.Tech.-2024 Batch 1st Semester\n--------------------------------------------------\n\n[Source 3]\nTitle: Microsoft Word - HANDBOOK 2024-2025-F\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf\nRerank Score: 0.678\nContent: Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skills for Entrepreneurship and Professional Development (ABCS-2024) during March 04-08, 2024 for the students. Campus Placement The T&P Cell of the Institute liaises with various industrial establishments and corporate houses to facilitate recruitment of graduating students. Placement record of the institute is remarkable. Leading National, International Organizations and PSU’s like BPCL, EIL, BEML visited the institution for placement. Major recruiters are Microsoft India, Google, Adobe Systems, Salesforce, Expedia Group, Winzo Games, Texas Instrumentation, SAP labs, Wells Fargo Synopsys, Brahmos Aerospace, American Express and many more. In the current academic year 2023-2024, till now more\n--------------------------------------------------\n\n[Source 4]\nTitle: Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/10/Advertisement-for-PhD-Admission-Even-Sem-2024-25-24102024.pdf\nRerank Score: 0.555\nContent: INSTITUTE FELLOWSHIP SEATS FOR EVEN SEMESTER OF ACADEMIC YEAR 2024-25 PH.D. INSTITUTE FELLOWSHIP SEAT MATRIX FOR ODD SEM OF AY 2024-25 Sr. No. Among all Departments/Schools Gen Gen (PWD) EWS EWS (PWD) OBC (NCL) OBC SC SC (PWD) ST ST Total (PWD) (PWD) 1 10 2 7 0 13 1 6 1 6 0 46 In addition to these seats, applications are also invited for Part-Time Ph.D. seats, Visvesvaraya Fellowship Scheme, Full-Time Ph.D. seats on CSIR-UGC-JRF etc. fellowship scheme or under any Full-Time Ph.D. seats in project fellowship (on minimum two-year fellowship). Such seats are variable in number depending on the availability of the supervisors’ slots of the concerned department/school for the Academic Year 2024-25. Reservation: Government of India reservation\n--------------------------------------------------\n\n[Source 5]\nTitle: Notification/Notices – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/notification-notices/\nRerank Score: -0.275\nContent: Notification/Notices – National Institute of Technology, Kurukshetra Notification/Notices General Notices 06-11-2025 Core Committee Members of Student Council 2025-26 Applications Invitation for RECK-66 Alumni Scholarships Nomination of Ph.D. Scholars for Students’ Council 2025-26 Notification for Guided Tour Schedule for Induction Programme to be held on 30.08.2025 & 31.08.2025 Orientation and Induction Programme full schedule from 25.08.2025 to 04.09.2025 Schedule Sequence of Visit to the Academic Area & Central Facilities Regarding Selected Best All rounder students (Boys ,Girls, PwBD) The Students’ Council has five seats of Ph.D research scholars Induction & Orientation Schedule of B.Tech. 2024 Batch Induction Programme of B.Tech. 2024 Batch at Hostel Common Rooms from 17.08.2024 to 19.08.2024 Grouped Guided Induction Schedule of B.Tech. 2024 at Teaching Departments and\n--------------------------------------------------\n"
+    },
+    {
+      "id": 3,
+      "query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+      "retrieved": [
+        {
+          "id": 2808,
+          "url": "https://nitkkr.ac.in/nirf/",
+          "title": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra",
+          "chunk_text": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The institute ranked 85st in the engineering category NIRF-2025 Certificate NITKKR 2025-ENGG NITKKR 2025 SDG NITKKR 2025 Overall NIRF 2024 The institute ranked 81st in the engineering category. NIRF-2024 Certificate NITKKR Overall 2024 DCS NITKKR ENGG 2024 DCS NIRF 2023 The institute ranked 58th in the engineering category. NIRF-2023 Certificate NIRF-2023 DCS NIRF 2022 The institute ranked 50th in the engineering category. NIRF 2022 Certificate NIRF- 2022 DCS NIRF 2021 The institute ranked 44th in the engineering category. NIRF 2021 Certificate NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020",
+          "source_file": "extracted_text\\_nirf_.txt",
+          "similarity_score": 8.094446182250977,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+          "rerank_score": 8.094446182250977
+        },
+        {
+          "id": 463,
+          "url": "https://nitkkr.ac.in/department-energy-science-and-engineering/",
+          "title": "Department Energy Science and Engineering – National Institute of Technology, Kurukshetra",
+          "chunk_text": "1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Colleges were unified by a common entrance exam. Therefore, REC Kurukshetra was renamed to National Institute of Technology under the NIT Act and was given a Deemed University status. Rankings Engineering rankings Engineering – India NIRF (2023) 58 NIRF (2024) 81 NITKKR is ranked 81st among the engineering colleges of India by National Institutional Ranking Framework (NIRF) in 2024. Prof. Ashwani Kumar, Head of the Department Department of Energy Science and Engineering (ES&E) Message: On behalf of the Department of Energy Science and Engineering, I heartly welcome the students who",
+          "source_file": "extracted_text\\_department-energy-science-and-engineering_.txt",
+          "similarity_score": 6.936427116394043,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+          "rerank_score": 6.936427116394043
+        },
+        {
+          "id": 9297,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf",
+          "title": "HANDBOOK-2025-26-Final.pdf",
+          "chunk_text": "NIT KURUKSHETRA 1 2025-26 NATIONAL INSTITUTE OF TECHNOLOGY (INSTITUTION OF NATIONAL IMPORTANCE) KURUKSHETRA - 136 119 HARYANA NIT KURUKSHETRA 2 NIT KURUKSHETRA 3 NIT KURUKSHETRA 4 Director’s Message Prof. B.V. Ramana Reddy Welcome to the Batch of 2025 - 2026 at the National Institute of Technology, Kurukshetra. Congratulations on your admission to this esteemed institution, which reflects your dedication and academic excellence. Our institute, located on the historically significant grounds where the Bhagwat Gita was delivered, offers a rich educational environment. Recognized nationally and internationally for its outstanding education system, NIT Kurukshetra provides a robust academic curriculum, emphasizing both theoretical knowledge and practical skills. We take pride in our cutting-edge research and development across various engineering and technological fields. As",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_11_HANDBOOK-2025-26-Final.pdf.txt",
+          "similarity_score": 5.51301908493042,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+          "rerank_score": 5.51301908493042
+        },
+        {
+          "id": 4526,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf",
+          "title": "Training & Placement Brochure 2023-24.cdr",
+          "chunk_text": "2023-24 PLACEMENT BROCHURE NIT KURUKSHETRA Institution of National Importance DIRECTOR'S DESK I National Institute of Technology Kurukshetra, an institute of National Importance, has entered into 60th years of its existence, and celebrating the Diamond Jubilee Year starting from 01.07.2022. Needless to say, our success stays sans boundaries, with a strong 40000 + Alumni dotting the World map serving in various capacities, building business establishments and entrepreneurs in their own right. NIT Kurukshetra stands 44th at NIRF ranking and at the 8th position among 31 NITs. Established in 1963, NIT Kurukshetra is an institution of national importance that nurtures it's students in their overall technical and personality development. NIT Kurukshetra has a rich tradition of pursuing excellence and has continually reinvented",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_04_Training-Placement-Brochure-2023-24.pdf.txt",
+          "similarity_score": 5.361053943634033,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+          "rerank_score": 5.361053943634033
+        },
+        {
+          "id": 2809,
+          "url": "https://nitkkr.ac.in/nirf/",
+          "title": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra",
+          "chunk_text": "NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020 DCS NIRF 2019 The institute ranked 41st in the engineering category. NIRF 2019 Certificate NIRF-2019 DCS NIRF 2018 The institute ranked 43rd in the engineering category. NIRF 2018 Results NIRF-2018 DCS NIRF 2017 The institute ranked 60th in the engineering category. NIRF 2017 Results DCS Data-MHRD, NIRF-Engg (2017) DCS Data-MHRD, NIRF-OVERALL (2017) For Comments, Feedback and Contact Dr. Neeraj Kaushik Email-id : neeraj.kaushik@nitkkr.ac.in Other Reports & Data All Report- MHRD, NIRF – ENGG All Report- MHRD, NIRF – Overall Executive Development Program Enterpreneur Ship Consultancy data for 2015-16 Sponsored Research Detail Summary of Consultancy for 2013-14/2014-15 and 2015-16 Top University Details",
+          "source_file": "extracted_text\\_nirf_.txt",
+          "similarity_score": 4.94734525680542,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+          "rerank_score": 4.94734525680542
+        }
+      ],
+      "answer": {
+        "query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'What is the NIRF 2025 engineering rank of NIT Kurukshetra?':\n\n• NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The institute ranked 85st in the engineering category NIRF-2025 Certificate NITKKR 2025-ENGG NITKKR 2025 SDG NITKKR 2025 Overall NIRF 2024 The institute ranked 81st in the engineering category. NIRF-2024 Certificate NITKKR Overall 2024 DCS NITKKR ENGG 2024 DCS NIRF 2023 The institute ranked 58th in the engineering category. NIRF-2023 Certificate NIRF-2023 DCS NIRF 2022 The institute ranked 50th in the engineering category. NIRF 2022 Certificate NIRF- 2022 DCS NIRF 2021 The institute ranked 44th in the engineering category. NIRF 2021 Certificate NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020\n• 1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Colleges were unified by a common entrance exam. Therefore, REC Kurukshetra was renamed to National Institute of Technology under the NIT Act and was given a Deemed University status. Rankings Engineering rankings Engineering – India NIRF (2023) 58 NIRF (2024) 81 NITKKR is ranked 81st among the engineering colleges of India by National Institutional Ranking Framework (NIRF) in 2024. Prof. Ashwani Kumar, Head of the Department Department of Energy Science and Engineering (ES&E) Message: On behalf of the Department of Energy Science and Engineering, I heartly welcome the students who\n• NIT KURUKSHETRA 1 2025-26 NATIONAL INSTITUTE OF TECHNOLOGY (INSTITUTION OF NATIONAL IMPORTANCE) KURUKSHETRA - 136 119 HARYANA NIT KURUKSHETRA 2 NIT KURUKSHETRA 3 NIT KURUKSHETRA 4 Director’s Message Prof. B.V. Ramana Reddy Welcome to the Batch of 2025 - 2026 at the National Institute of Technology, Kurukshetra. Congratulations on your admission to this esteemed institution, which reflects your dedication and academic excellence. Our institute, located on the historically significant grounds where the Bhagwat Gita was delivered, offers a rich educational environment. Recognized nationally and internationally for its outstanding education system, NIT Kurukshetra provides a robust academic curriculum, emphasizing both theoretical knowledge and practical skills. We take pride in our cutting-edge research and development across various engineering and technological fields. As\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/nirf/",
+            "score": 8.094446182250977,
+            "score_type": "rerank",
+            "content_preview": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The ins..."
+          },
+          {
+            "title": "Department Energy Science and Engineering – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/department-energy-science-and-engineering/",
+            "score": 6.936427116394043,
+            "score_type": "rerank",
+            "content_preview": "1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Coll..."
+          },
+          {
+            "title": "HANDBOOK-2025-26-Final.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf",
+            "score": 5.51301908493042,
+            "score_type": "rerank",
+            "content_preview": "NIT KURUKSHETRA 1 2025-26 NATIONAL INSTITUTE OF TECHNOLOGY (INSTITUTION OF NATIONAL IMPORTANCE) KURUKSHETRA - 136 119 HARYANA NIT KURUKSHETRA 2 NIT KURUKSHETRA 3 NIT KURUKSHETRA 4 Director’s Message P..."
+          },
+          {
+            "title": "Training & Placement Brochure 2023-24.cdr",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf",
+            "score": 5.361053943634033,
+            "score_type": "rerank",
+            "content_preview": "2023-24 PLACEMENT BROCHURE NIT KURUKSHETRA Institution of National Importance DIRECTOR'S DESK I National Institute of Technology Kurukshetra, an institute of National Importance, has entered into 60th..."
+          },
+          {
+            "title": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/nirf/",
+            "score": 4.94734525680542,
+            "score_type": "rerank",
+            "content_preview": "NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020 DCS NIRF 2019 The institute ranked 41st in the engineering category. NIRF 2019 Certificate NIR..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/nirf/\nRerank Score: 8.094\nContent: NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The institute ranked 85st in the engineering category NIRF-2025 Certificate NITKKR 2025-ENGG NITKKR 2025 SDG NITKKR 2025 Overall NIRF 2024 The institute ranked 81st in the engineering category. NIRF-2024 Certificate NITKKR Overall 2024 DCS NITKKR ENGG 2024 DCS NIRF 2023 The institute ranked 58th in the engineering category. NIRF-2023 Certificate NIRF-2023 DCS NIRF 2022 The institute ranked 50th in the engineering category. NIRF 2022 Certificate NIRF- 2022 DCS NIRF 2021 The institute ranked 44th in the engineering category. NIRF 2021 Certificate NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020\n--------------------------------------------------\n\n[Source 2]\nTitle: Department Energy Science and Engineering – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/department-energy-science-and-engineering/\nRerank Score: 6.936\nContent: 1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Colleges were unified by a common entrance exam. Therefore, REC Kurukshetra was renamed to National Institute of Technology under the NIT Act and was given a Deemed University status. Rankings Engineering rankings Engineering – India NIRF (2023) 58 NIRF (2024) 81 NITKKR is ranked 81st among the engineering colleges of India by National Institutional Ranking Framework (NIRF) in 2024. Prof. Ashwani Kumar, Head of the Department Department of Energy Science and Engineering (ES&E) Message: On behalf of the Department of Energy Science and Engineering, I heartly welcome the students who\n--------------------------------------------------\n\n[Source 3]\nTitle: HANDBOOK-2025-26-Final.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf\nRerank Score: 5.513\nContent: NIT KURUKSHETRA 1 2025-26 NATIONAL INSTITUTE OF TECHNOLOGY (INSTITUTION OF NATIONAL IMPORTANCE) KURUKSHETRA - 136 119 HARYANA NIT KURUKSHETRA 2 NIT KURUKSHETRA 3 NIT KURUKSHETRA 4 Director’s Message Prof. B.V. Ramana Reddy Welcome to the Batch of 2025 - 2026 at the National Institute of Technology, Kurukshetra. Congratulations on your admission to this esteemed institution, which reflects your dedication and academic excellence. Our institute, located on the historically significant grounds where the Bhagwat Gita was delivered, offers a rich educational environment. Recognized nationally and internationally for its outstanding education system, NIT Kurukshetra provides a robust academic curriculum, emphasizing both theoretical knowledge and practical skills. We take pride in our cutting-edge research and development across various engineering and technological fields. As\n--------------------------------------------------\n\n[Source 4]\nTitle: Training & Placement Brochure 2023-24.cdr\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf\nRerank Score: 5.361\nContent: 2023-24 PLACEMENT BROCHURE NIT KURUKSHETRA Institution of National Importance DIRECTOR'S DESK I National Institute of Technology Kurukshetra, an institute of National Importance, has entered into 60th years of its existence, and celebrating the Diamond Jubilee Year starting from 01.07.2022. Needless to say, our success stays sans boundaries, with a strong 40000 + Alumni dotting the World map serving in various capacities, building business establishments and entrepreneurs in their own right. NIT Kurukshetra stands 44th at NIRF ranking and at the 8th position among 31 NITs. Established in 1963, NIT Kurukshetra is an institution of national importance that nurtures it's students in their overall technical and personality development. NIT Kurukshetra has a rich tradition of pursuing excellence and has continually reinvented\n--------------------------------------------------\n\n[Source 5]\nTitle: NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/nirf/\nRerank Score: 4.947\nContent: NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020 DCS NIRF 2019 The institute ranked 41st in the engineering category. NIRF 2019 Certificate NIRF-2019 DCS NIRF 2018 The institute ranked 43rd in the engineering category. NIRF 2018 Results NIRF-2018 DCS NIRF 2017 The institute ranked 60th in the engineering category. NIRF 2017 Results DCS Data-MHRD, NIRF-Engg (2017) DCS Data-MHRD, NIRF-OVERALL (2017) For Comments, Feedback and Contact Dr. Neeraj Kaushik Email-id : neeraj.kaushik@nitkkr.ac.in Other Reports & Data All Report- MHRD, NIRF – ENGG All Report- MHRD, NIRF – Overall Executive Development Program Enterpreneur Ship Consultancy data for 2015-16 Sponsored Research Detail Summary of Consultancy for 2013-14/2014-15 and 2015-16 Top University Details\n--------------------------------------------------\n"
+    },
+    {
+      "id": 4,
+      "query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+      "retrieved": [
+        {
+          "id": 392,
+          "url": "https://nitkkr.ac.in/computer-engg/",
+          "title": "Computer Engineering – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. Department also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence, data science and machine learning. By",
+          "source_file": "extracted_text\\_computer-engg_.txt",
+          "similarity_score": 9.023520469665527,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+          "rerank_score": 9.023520469665527
+        },
+        {
+          "id": 96,
+          "url": "https://nitkkr.ac.in/about-us/",
+          "title": "About Us – National Institute of Technology, Kurukshetra",
+          "chunk_text": "About Us – National Institute of Technology, Kurukshetra About Us Department Profile The department started offering B.Tech. Programme in Computer Engineering in 1987 with an initial intake of 30 students, which was subsequently raised to 210. The department also started B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) and 2024-25 with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence,",
+          "source_file": "extracted_text\\_about-us_.txt",
+          "similarity_score": 8.981940269470215,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+          "rerank_score": 8.981940269470215
+        },
+        {
+          "id": 8606,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/09/Data-to-decisions.pdf",
+          "title": "Data to decisions.docx",
+          "chunk_text": "B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Mayank Dave Coordinators Dr. Banhi Sanyal Dr. Punit Kumar Important Dates Last date of Registration: Sept. 28,",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_09_Data-to-decisions.pdf.txt",
+          "similarity_score": 8.845638275146484,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+          "rerank_score": 8.845638275146484
+        },
+        {
+          "id": 6911,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/11/PMADA-2024.docx.pdf",
+          "title": "PMADA-2024.docx",
+          "chunk_text": "Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs, i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Punit Kumar Course Coordinator(s) Dr. Banhi Sanyal, Dr. Amandeep Kaur Important Dates Last date of Registration: December 18, 2024 For",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_11_PMADA-2024.docx.pdf.txt",
+          "similarity_score": 8.664327621459961,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+          "rerank_score": 8.664327621459961
+        },
+        {
+          "id": 8599,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/09/Brochure-ML-CMIA-2025.pdf",
+          "title": "Brochure-ML-CMIA-2025.pdf",
+          "chunk_text": "Computer Engineering (CoE), NIT KKR The department started offering B. Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 400. The Department is offering a new undergraduate program from 2023 - 24 academic session in AI & ML. The department is running four B. Tech. Programs, i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science (AI & DS). Chief Patron Prof. B. V. Ramana Reddy, Director, NIT Kurukshetra Patron Prof. A. K. Singh, HoD CoE, NIT Kurukshetra Convener Dr. Parveen Kumar, Assistant Professor, NIT Kurukshetra Course Coordinator(s) Dr. Mahendra Kumar Murmu, Assistant Professor, NIT Kurukshetra Dr. Bharati Sinha, Assistant Professor,",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_09_Brochure-ML-CMIA-2025.pdf.txt",
+          "similarity_score": 8.456836700439453,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+          "rerank_score": 8.456836700439453
+        }
+      ],
+      "answer": {
+        "query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'When did the Computer Engineering department start the B.Tech programme and what was the initial intake?':\n\n• Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. Department also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence, data science and machine learning. By\n• About Us – National Institute of Technology, Kurukshetra About Us Department Profile The department started offering B.Tech. Programme in Computer Engineering in 1987 with an initial intake of 30 students, which was subsequently raised to 210. The department also started B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) and 2024-25 with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence,\n• B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Mayank Dave Coordinators Dr. Banhi Sanyal Dr. Punit Kumar Important Dates Last date of Registration: Sept. 28,\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Computer Engineering – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/computer-engg/",
+            "score": 9.023520469665527,
+            "score_type": "rerank",
+            "content_preview": "Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake..."
+          },
+          {
+            "title": "About Us – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/about-us/",
+            "score": 8.981940269470215,
+            "score_type": "rerank",
+            "content_preview": "About Us – National Institute of Technology, Kurukshetra About Us Department Profile The department started offering B.Tech. Programme in Computer Engineering in 1987 with an initial intake of 30 stud..."
+          },
+          {
+            "title": "Data to decisions.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/09/Data-to-decisions.pdf",
+            "score": 8.845638275146484,
+            "score_type": "rerank",
+            "content_preview": "B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 20..."
+          },
+          {
+            "title": "PMADA-2024.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/11/PMADA-2024.docx.pdf",
+            "score": 8.664327621459961,
+            "score_type": "rerank",
+            "content_preview": "Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present i..."
+          },
+          {
+            "title": "Brochure-ML-CMIA-2025.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/09/Brochure-ML-CMIA-2025.pdf",
+            "score": 8.456836700439453,
+            "score_type": "rerank",
+            "content_preview": "Computer Engineering (CoE), NIT KKR The department started offering B. Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 400. The Department..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Computer Engineering – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/computer-engg/\nRerank Score: 9.024\nContent: Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. Department also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence, data science and machine learning. By\n--------------------------------------------------\n\n[Source 2]\nTitle: About Us – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/about-us/\nRerank Score: 8.982\nContent: About Us – National Institute of Technology, Kurukshetra About Us Department Profile The department started offering B.Tech. Programme in Computer Engineering in 1987 with an initial intake of 30 students, which was subsequently raised to 210. The department also started B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) and 2024-25 with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence,\n--------------------------------------------------\n\n[Source 3]\nTitle: Data to decisions.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/09/Data-to-decisions.pdf\nRerank Score: 8.846\nContent: B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Mayank Dave Coordinators Dr. Banhi Sanyal Dr. Punit Kumar Important Dates Last date of Registration: Sept. 28,\n--------------------------------------------------\n\n[Source 4]\nTitle: PMADA-2024.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/11/PMADA-2024.docx.pdf\nRerank Score: 8.664\nContent: Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs, i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Punit Kumar Course Coordinator(s) Dr. Banhi Sanyal, Dr. Amandeep Kaur Important Dates Last date of Registration: December 18, 2024 For\n--------------------------------------------------\n\n[Source 5]\nTitle: Brochure-ML-CMIA-2025.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/09/Brochure-ML-CMIA-2025.pdf\nRerank Score: 8.457\nContent: Computer Engineering (CoE), NIT KKR The department started offering B. Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 400. The Department is offering a new undergraduate program from 2023 - 24 academic session in AI & ML. The department is running four B. Tech. Programs, i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science (AI & DS). Chief Patron Prof. B. V. Ramana Reddy, Director, NIT Kurukshetra Patron Prof. A. K. Singh, HoD CoE, NIT Kurukshetra Convener Dr. Parveen Kumar, Assistant Professor, NIT Kurukshetra Course Coordinator(s) Dr. Mahendra Kumar Murmu, Assistant Professor, NIT Kurukshetra Dr. Bharati Sinha, Assistant Professor,\n--------------------------------------------------\n"
+    },
+    {
+      "id": 5,
+      "query": "When was the Central Library set up?",
+      "retrieved": [
+        {
+          "id": 2690,
+          "url": "https://nitkkr.ac.in/library/",
+          "title": "Central Library – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra has a very spacious library with a good collection of documents, which includes text and reference books, CD-ROMs, and a large number of print and online journals and e-books. With its growing resources, space, and services, the library caters to the needs of faculty, researchers, scholars, and students. Library Collection (as on 31.03.2025) Library Books 57877 Book Bank 82813 Back Sets 7097 Standards 10097 CDs/DVDs 855 e-Books 12272 Thesis 6355 Total Documents 177366 Total Floor Area & Reading Space : The Library is a growing organism. To meet all the requirements,",
+          "source_file": "extracted_text\\_library_.txt",
+          "similarity_score": 7.261521339416504,
+          "matched_query": "When was the Central Library set up?",
+          "rerank_score": 7.261521339416504
+        },
+        {
+          "id": 3629,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2022/12/Vol-1-issue-1-Sept.2017.pdf",
+          "title": "NEWS LETTER' 17 new.cdr",
+          "chunk_text": "The central library with state-of-the-art faciliƟes houses a huge collecƟon of over 1, 90,000 documents. The library subscribes to over 4500 journals and online resources. The centre of compuƟng and networking provides compuƟng and networking infrastructure for informaƟon access to students, faculty and staﬀ through a campus wide local area network with OFC backbone. Focussed aƩempts are made for the growth of the students by providing them with an array of extra- and co-curricular acƟviƟes. State-of-the-art sports and games faciliƟes including swimming pool, and technical and cultural clubs contribute to wholesome health and holisƟc development of the students. During its exemplary journey of over ﬁve decades, NIT Kurukshetra has been successful in making remarkable strides in teaching, learning, research and",
+          "source_file": "extracted_text\\_wp-content_uploads_2022_12_Vol-1-issue-1-Sept.2017.pdf.txt",
+          "similarity_score": -5.040256500244141,
+          "matched_query": "When was the Central Library set up?",
+          "rerank_score": -5.040256500244141
+        },
+        {
+          "id": 3695,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2022/12/Vol-2-issue-1-january-2018.pdf",
+          "title": "Vol-2-issue-1-january-2018.pdf",
+          "chunk_text": "Challenges for Libraries\"(29'h HIrA National Gonference) on the 29* Birth Anniversary of Dr. S R Ranganathan (12-13 Augrust r 20lT) A two-day National Conference on \"Digital Revolution and Challenges for Libraries\" (29'n HLA National Conference) at NIT Kurukshetra was inaugurated by the Hon'ble Director Dr. Satish Kumar. The p rogra m was sta rted with opening welcome note by Dr. Krishan Gopal, organizing secretary and librarian of institute. In his welcome note he welcomed the chief guest, president of Haryana Library Association, delegates, faculty, staff and others present in the function. Prof. Manoj Joshi, President of Haryana Library Association welcomed chief guest Hon'ble Director Dr. Satish Kumar, Prof. Jagtar Singh, Prof. Pratibha Agrawal, delegates, faculty, staffs and others present in",
+          "source_file": "extracted_text\\_wp-content_uploads_2022_12_Vol-2-issue-1-january-2018.pdf.txt",
+          "similarity_score": -7.06730318069458,
+          "matched_query": "When was the Central Library set up?",
+          "rerank_score": -7.06730318069458
+        },
+        {
+          "id": 7558,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+          "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+          "chunk_text": "Bank. Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 121 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for all the disciplines of engineering. It is entrusted with the following responsibilities. I. Provide training to all B Tech. 1st/2nd semester students, 3rd/4th semester students of Production & Industrial Engineering discipline and 4th/ 5th",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_12_Handbook-of-Information-2024-25.pdf.txt",
+          "similarity_score": -7.532510757446289,
+          "matched_query": "When was the Central Library set up?",
+          "rerank_score": -7.532510757446289
+        },
+        {
+          "id": 4244,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+          "title": "FINAL HANDBOOK 2023-2024.docx",
+          "chunk_text": "The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 106 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_01_FINAL-HANDBOOK-2023-2024.pdf.txt",
+          "similarity_score": -8.295153617858887,
+          "matched_query": "When was the Central Library set up?",
+          "rerank_score": -8.295153617858887
+        }
+      ],
+      "answer": {
+        "query": "When was the Central Library set up?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'When was the Central Library set up?':\n\n• Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra has a very spacious library with a good collection of documents, which includes text and reference books, CD-ROMs, and a large number of print and online journals and e-books. With its growing resources, space, and services, the library caters to the needs of faculty, researchers, scholars, and students. Library Collection (as on 31.03.2025) Library Books 57877 Book Bank 82813 Back Sets 7097 Standards 10097 CDs/DVDs 855 e-Books 12272 Thesis 6355 Total Documents 177366 Total Floor Area & Reading Space : The Library is a growing organism. To meet all the requirements,\n• The central library with state-of-the-art faciliƟes houses a huge collecƟon of over 1, 90,000 documents. The library subscribes to over 4500 journals and online resources. The centre of compuƟng and networking provides compuƟng and networking infrastructure for informaƟon access to students, faculty and staﬀ through a campus wide local area network with OFC backbone. Focussed aƩempts are made for the growth of the students by providing them with an array of extra- and co-curricular acƟviƟes. State-of-the-art sports and games faciliƟes including swimming pool, and technical and cultural clubs contribute to wholesome health and holisƟc development of the students. During its exemplary journey of over ﬁve decades, NIT Kurukshetra has been successful in making remarkable strides in teaching, learning, research and\n• Challenges for Libraries\"(29'h HIrA National Gonference) on the 29* Birth Anniversary of Dr. S R Ranganathan (12-13 Augrust r 20lT) A two-day National Conference on \"Digital Revolution and Challenges for Libraries\" (29'n HLA National Conference) at NIT Kurukshetra was inaugurated by the Hon'ble Director Dr. Satish Kumar. The p rogra m was sta rted with opening welcome note by Dr. Krishan Gopal, organizing secretary and librarian of institute. In his welcome note he welcomed the chief guest, president of Haryana Library Association, delegates, faculty, staff and others present in the function. Prof. Manoj Joshi, President of Haryana Library Association welcomed chief guest Hon'ble Director Dr. Satish Kumar, Prof. Jagtar Singh, Prof. Pratibha Agrawal, delegates, faculty, staffs and others present in\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Central Library – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/library/",
+            "score": 7.261521339416504,
+            "score_type": "rerank",
+            "content_preview": "Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra ..."
+          },
+          {
+            "title": "NEWS LETTER' 17 new.cdr",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2022/12/Vol-1-issue-1-Sept.2017.pdf",
+            "score": -5.040256500244141,
+            "score_type": "rerank",
+            "content_preview": "The central library with state-of-the-art faciliƟes houses a huge collecƟon of over 1, 90,000 documents. The library subscribes to over 4500 journals and online resources. The centre of compuƟng and n..."
+          },
+          {
+            "title": "Vol-2-issue-1-january-2018.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2022/12/Vol-2-issue-1-january-2018.pdf",
+            "score": -7.06730318069458,
+            "score_type": "rerank",
+            "content_preview": "Challenges for Libraries\"(29'h HIrA National Gonference) on the 29* Birth Anniversary of Dr. S R Ranganathan (12-13 Augrust r 20lT) A two-day National Conference on \"Digital Revolution and Challenges ..."
+          },
+          {
+            "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+            "score": -7.532510757446289,
+            "score_type": "rerank",
+            "content_preview": "Bank. Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Bind..."
+          },
+          {
+            "title": "FINAL HANDBOOK 2023-2024.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+            "score": -8.295153617858887,
+            "score_type": "rerank",
+            "content_preview": "The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Central Library – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/library/\nRerank Score: 7.262\nContent: Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra has a very spacious library with a good collection of documents, which includes text and reference books, CD-ROMs, and a large number of print and online journals and e-books. With its growing resources, space, and services, the library caters to the needs of faculty, researchers, scholars, and students. Library Collection (as on 31.03.2025) Library Books 57877 Book Bank 82813 Back Sets 7097 Standards 10097 CDs/DVDs 855 e-Books 12272 Thesis 6355 Total Documents 177366 Total Floor Area & Reading Space : The Library is a growing organism. To meet all the requirements,\n--------------------------------------------------\n\n[Source 2]\nTitle: NEWS LETTER' 17 new.cdr\nURL: https://nitkkr.ac.in/wp-content/uploads/2022/12/Vol-1-issue-1-Sept.2017.pdf\nRerank Score: -5.040\nContent: The central library with state-of-the-art faciliƟes houses a huge collecƟon of over 1, 90,000 documents. The library subscribes to over 4500 journals and online resources. The centre of compuƟng and networking provides compuƟng and networking infrastructure for informaƟon access to students, faculty and staﬀ through a campus wide local area network with OFC backbone. Focussed aƩempts are made for the growth of the students by providing them with an array of extra- and co-curricular acƟviƟes. State-of-the-art sports and games faciliƟes including swimming pool, and technical and cultural clubs contribute to wholesome health and holisƟc development of the students. During its exemplary journey of over ﬁve decades, NIT Kurukshetra has been successful in making remarkable strides in teaching, learning, research and\n--------------------------------------------------\n\n[Source 3]\nTitle: Vol-2-issue-1-january-2018.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2022/12/Vol-2-issue-1-january-2018.pdf\nRerank Score: -7.067\nContent: Challenges for Libraries\"(29'h HIrA National Gonference) on the 29* Birth Anniversary of Dr. S R Ranganathan (12-13 Augrust r 20lT) A two-day National Conference on \"Digital Revolution and Challenges for Libraries\" (29'n HLA National Conference) at NIT Kurukshetra was inaugurated by the Hon'ble Director Dr. Satish Kumar. The p rogra m was sta rted with opening welcome note by Dr. Krishan Gopal, organizing secretary and librarian of institute. In his welcome note he welcomed the chief guest, president of Haryana Library Association, delegates, faculty, staff and others present in the function. Prof. Manoj Joshi, President of Haryana Library Association welcomed chief guest Hon'ble Director Dr. Satish Kumar, Prof. Jagtar Singh, Prof. Pratibha Agrawal, delegates, faculty, staffs and others present in\n--------------------------------------------------\n\n[Source 4]\nTitle: Microsoft Word - HANDBOOK 2024-2025-F\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf\nRerank Score: -7.533\nContent: Bank. Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 121 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for all the disciplines of engineering. It is entrusted with the following responsibilities. I. Provide training to all B Tech. 1st/2nd semester students, 3rd/4th semester students of Production & Industrial Engineering discipline and 4th/ 5th\n--------------------------------------------------\n\n[Source 5]\nTitle: FINAL HANDBOOK 2023-2024.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf\nRerank Score: -8.295\nContent: The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 106 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for\n--------------------------------------------------\n"
+    }
+  ],
+  "stats_B": {
+    "total_chunks": 9736,
+    "unique_documents": 1327,
+    "total_words": 1070948,
+    "average_chunk_length": 109.9987674609696,
+    "next_chunk_id": 9736,
+    "model_name": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "groq_enabled": false,
+    "groq_model": null,
+    "groq_available": false,
+    "reranker_enabled": false
+  },
+  "mode_B": [
+    {
+      "id": 1,
+      "query": "What is the fee structure for B.Tech 2025-29?",
+      "retrieved": [
+        {
+          "id": 791,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Between 01 lakh to 05 Lakh(including exact 1 & 5 lakh) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Greater than 05 Lakh) Fee Structure for MCA (2023-26) (Regular Students) Click here to browse archived Fee Structure notices.",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 0.6494758502770912,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?"
+        },
+        {
+          "id": 790,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD Fee Structures for Scholars Enrolled in AY 2022-23 and Odd Sem of AY 2023-24 Fee Structure for Full time Ph.d scholars for AY 2023-24 Fee structure for Part time Ph.D Scholars for AY 2023-24 Fee Structure for Odd Semester 2023-24 Notification regarding Fee Payment Link for Odd Semester 2023-24 Fee structure for Admission (Academic Year 2023-24) Fee Structure for MCA (2023-26) (Self-finance Students) Fee Structure for MBA (2023-25) (Regular Students) Fee Structure for M.Tech. (2023-25) (General,OBC & EWS) Fee Structure for M.Tech. (2023-25) (SC,ST & PWD(all category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 0.5967218670264569,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?"
+        },
+        {
+          "id": 789,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc.: Physics,Chemistry & Mathematics (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (General,OBC & EWS) Fee Structure for M.Tech. (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (Sponsored Students) PhD fee structure 2024-25 Fee Structure & Notification regarding Fee Payment Link for Even Semester 2023-24 Notification of Fee Payment link for Even Semester 2023-24 Fee Structure & Notification regarding Fee Payment Link for Odd Semester 2023-24 PhD Fee Structure for Scholars Enrolled in Even Sem of AY 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 0.5821106114584346,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?"
+        },
+        {
+          "id": 788,
+          "url": "https://nitkkr.ac.in/fee-structure/",
+          "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+          "chunk_text": "2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure for Admission (Academic Year 2024–25) PG fee structure for DASA-CIWG, ICCR, MEA UG-PG FEE STRUCTURES FOR DASA-CIWG, MEA, ICCR B. Tech. Fees Structure (2024-28) Batch B. Arch. Fees Structure (2024-29) Batch M. Tech. Integrated Fee Structure for (2024-29) Batch Fee Structure for MBA (2024-26) (Regular Students) Fee Structure for MBA (2024-26) Sponsored Category Fee Structure for MCA (2024-27) (Self Finance Students) Fee Structure for MCA (2024-27) (Regular Students) M. Tech. Integrated Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee",
+          "source_file": "extracted_text\\_fee-structure_.txt",
+          "similarity_score": 0.5800288444558088,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?"
+        },
+        {
+          "id": 150,
+          "url": "https://nitkkr.ac.in/account-sect-balance-institute-fee-for-m-tech-and-m-sc-for-ay-2024-25/",
+          "title": "Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. – National Institute of Technology, Kurukshetra Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25.",
+          "source_file": "extracted_text\\_account-sect-balance-institute-fee-for-m-tech-and-m-sc-for-ay-2024-25_.txt",
+          "similarity_score": 0.5602777194475747,
+          "matched_query": "What is the fee structure for B.Tech 2025-29?"
+        }
+      ],
+      "answer": {
+        "query": "What is the fee structure for B.Tech 2025-29?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'What is the fee structure for B.Tech 2025-29?':\n\n• M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Between 01 lakh to 05 Lakh(including exact 1 & 5 lakh) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Greater than 05 Lakh) Fee Structure for MCA (2023-26) (Regular Students) Click here to browse archived Fee Structure notices.\n• 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD Fee Structures for Scholars Enrolled in AY 2022-23 and Odd Sem of AY 2023-24 Fee Structure for Full time Ph.d scholars for AY 2023-24 Fee structure for Part time Ph.D Scholars for AY 2023-24 Fee Structure for Odd Semester 2023-24 Notification regarding Fee Payment Link for Odd Semester 2023-24 Fee structure for Admission (Academic Year 2023-24) Fee Structure for MCA (2023-26) (Self-finance Students) Fee Structure for MBA (2023-25) (Regular Students) Fee Structure for M.Tech. (2023-25) (General,OBC & EWS) Fee Structure for M.Tech. (2023-25) (SC,ST & PWD(all category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01\n• Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc.: Physics,Chemistry & Mathematics (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (General,OBC & EWS) Fee Structure for M.Tech. (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (Sponsored Students) PhD fee structure 2024-25 Fee Structure & Notification regarding Fee Payment Link for Even Semester 2023-24 Notification of Fee Payment link for Even Semester 2023-24 Fee Structure & Notification regarding Fee Payment Link for Odd Semester 2023-24 PhD Fee Structure for Scholars Enrolled in Even Sem of AY 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 0.6494758502770912,
+            "score_type": "similarity",
+            "content_preview": "M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2..."
+          },
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 0.5967218670264569,
+            "score_type": "similarity",
+            "content_preview": "2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD Fee Structures for Scholars Enrolled in AY 2022-23 and Odd Sem of AY 2023-24 Fee Structure for Full time Ph.d scholars..."
+          },
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 0.5821106114584346,
+            "score_type": "similarity",
+            "content_preview": "Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc..."
+          },
+          {
+            "title": "Fee Structure – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/fee-structure/",
+            "score": 0.5800288444558088,
+            "score_type": "similarity",
+            "content_preview": "2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure..."
+          },
+          {
+            "title": "Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/account-sect-balance-institute-fee-for-m-tech-and-m-sc-for-ay-2024-25/",
+            "score": 0.5602777194475747,
+            "score_type": "similarity",
+            "content_preview": "Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. – National Institute of Technology, Kurukshetra Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. Balanc..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRelevance Score: 0.649\nContent: M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01 Lakh and SC, ST & PWD(All Category) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Between 01 lakh to 05 Lakh(including exact 1 & 5 lakh) Fee Structure for B.Tech. (2023-27) (General, EWS & OBC-Income Greater than 05 Lakh) Fee Structure for MCA (2023-26) (Regular Students) Click here to browse archived Fee Structure notices.\n--------------------------------------------------\n\n[Source 2]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRelevance Score: 0.597\nContent: 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD Fee Structures for Scholars Enrolled in AY 2022-23 and Odd Sem of AY 2023-24 Fee Structure for Full time Ph.d scholars for AY 2023-24 Fee structure for Part time Ph.D Scholars for AY 2023-24 Fee Structure for Odd Semester 2023-24 Notification regarding Fee Payment Link for Odd Semester 2023-24 Fee structure for Admission (Academic Year 2023-24) Fee Structure for MCA (2023-26) (Self-finance Students) Fee Structure for MBA (2023-25) (Regular Students) Fee Structure for M.Tech. (2023-25) (General,OBC & EWS) Fee Structure for M.Tech. (2023-25) (SC,ST & PWD(all category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2023-25) (Regular Students) Fee Structure for B.Tech. (2023-27) (General-OBC-EWS Income Below 01\n--------------------------------------------------\n\n[Source 3]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRelevance Score: 0.582\nContent: Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee Structure for M.Sc.-Physics,Chemistry & Mathematics (2024-26) (Regular Students) Fee Structure for M.Sc.: Physics,Chemistry & Mathematics (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (General,OBC & EWS) Fee Structure for M.Tech. (2024-26) (Self Finance Students) Fee Structure for M.Tech. (2024-26) (Sponsored Students) PhD fee structure 2024-25 Fee Structure & Notification regarding Fee Payment Link for Even Semester 2023-24 Notification of Fee Payment link for Even Semester 2023-24 Fee Structure & Notification regarding Fee Payment Link for Odd Semester 2023-24 PhD Fee Structure for Scholars Enrolled in Even Sem of AY 2023-24 Batch PhD Fee structure for Scholars Enrolled in and up to AY 2021-22 PhD\n--------------------------------------------------\n\n[Source 4]\nTitle: Fee Structure – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/fee-structure/\nRelevance Score: 0.580\nContent: 2025-26 Fee Structure for MBA Regular Category for the AY 2025-26 Fee Structure for MCA Regular Category for the AY 2025-26 Fee Structure for MCA Self Finance Category for the AY 2025-26 Fee structure for Admission (Academic Year 2024–25) PG fee structure for DASA-CIWG, ICCR, MEA UG-PG FEE STRUCTURES FOR DASA-CIWG, MEA, ICCR B. Tech. Fees Structure (2024-28) Batch B. Arch. Fees Structure (2024-29) Batch M. Tech. Integrated Fee Structure for (2024-29) Batch Fee Structure for MBA (2024-26) (Regular Students) Fee Structure for MBA (2024-26) Sponsored Category Fee Structure for MCA (2024-27) (Self Finance Students) Fee Structure for MCA (2024-27) (Regular Students) M. Tech. Integrated Fee Structure for (2024-29) Fee Structure for M.Tech. (2024-26) (SC,ST & PWD) (All Category) Fee\n--------------------------------------------------\n\n[Source 5]\nTitle: Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/account-sect-balance-institute-fee-for-m-tech-and-m-sc-for-ay-2024-25/\nRelevance Score: 0.560\nContent: Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. – National Institute of Technology, Kurukshetra Account Sect: Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25. Balance Institute Fee for M.Tech and M.Sc. for AY 2024-25.\n--------------------------------------------------\n"
+    },
+    {
+      "id": 2,
+      "query": "What are the placement statistics for the 2024-25 academic session?",
+      "retrieved": [
+        {
+          "id": 2927,
+          "url": "https://nitkkr.ac.in/placement-statistics/",
+          "title": "Placement Statistics – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic Session 2020-21 FN Academic-Session-2019-20 FN Academic Session 2018-19 FN Academic Session 2018_19 Academic Session 2017_18 Academic Session 2017-18 FN Academic Session 2016_17",
+          "source_file": "extracted_text\\_placement-statistics_.txt",
+          "similarity_score": 0.685117992975191,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?"
+        },
+        {
+          "id": 4543,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf",
+          "title": "Training & Placement Brochure 2023-24.cdr",
+          "chunk_text": "support possible to the recruiting companies. 3 Auditorium and lecture halls fully equipped with latest multimedia and Wi-Fi for pre-placement talks (PPTs), workshops etc. Facility of tele-conferencing, video-conferencing and online interviews. Seminar and conference rooms for group discussions and personal interviews. In-campus accommodation with modern facilities in the guest house for the recruiting panel. Complete assistance by the student co-ordinators at each level of placement process. Highly motivated and experienced staff to synchronize the whole process. PLACEMENT PROCEDURE 4 The placement season begins in the month of August and goes up till June of the following year Invitations with the relevant information are sent to various organisations by the Placement Cell The interested organisations are requested to share the relevant",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_04_Training-Placement-Brochure-2023-24.pdf.txt",
+          "similarity_score": 0.5748246819283847,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?"
+        },
+        {
+          "id": 353,
+          "url": "https://nitkkr.ac.in/category/announcements/",
+          "title": "Announcements – National Institute of Technology, Kurukshetra",
+          "chunk_text": "4, 2025 Notification and time slots for Mid Semester Exam-II for Nov./Dec.-2025 Examination Session. November 3, 2025 Handbook of Information 2025-26",
+          "source_file": "extracted_text\\_category_announcements_.txt",
+          "similarity_score": 0.571817019682529,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?"
+        },
+        {
+          "id": 7565,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+          "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+          "chunk_text": "Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skills for Entrepreneurship and Professional Development (ABCS-2024) during March 04-08, 2024 for the students. Campus Placement The T&P Cell of the Institute liaises with various industrial establishments and corporate houses to facilitate recruitment of graduating students. Placement record of the institute is remarkable. Leading National, International Organizations and PSU’s like BPCL, EIL, BEML visited the institution for placement. Major recruiters are Microsoft India, Google, Adobe Systems, Salesforce, Expedia Group, Winzo Games, Texas Instrumentation, SAP labs, Wells Fargo Synopsys, Brahmos Aerospace, American Express and many more. In the current academic year 2023-2024, till now more",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_12_Handbook-of-Information-2024-25.pdf.txt",
+          "similarity_score": 0.5607905209471966,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?"
+        },
+        {
+          "id": 8020,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/04/Placement-Policy_F.pdf",
+          "title": "Placement-Policy_F.pdf",
+          "chunk_text": "To Understand and adhere to the institute placement policy; 2. Providing all necessary and relevant information to the Training & Placement cell as and when required and in a time-bound manner; 3. Keep their conduct to the highest level possible of the professional standards and not detrimental to the goodwill of the training & placement cell, institute, and/or the company; 4. Attending mandatory sessions as declared by the Training & Placement cell regarding skill enhancement/ briefing related to placement and internship; 5. Attending mandatory sessions as declared by the company offering placement and internship 4.0 Placement Process The placement process for the session shall begin in July/August every year. The process flow for the typical placement/internship shall be as follows:",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_04_Placement-Policy_F.pdf.txt",
+          "similarity_score": 0.5324312024723125,
+          "matched_query": "What are the placement statistics for the 2024-25 academic session?"
+        }
+      ],
+      "answer": {
+        "query": "What are the placement statistics for the 2024-25 academic session?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'What are the placement statistics for the 2024-25 academic session?':\n\n• Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic Session 2020-21 FN Academic-Session-2019-20 FN Academic Session 2018-19 FN Academic Session 2018_19 Academic Session 2017_18 Academic Session 2017-18 FN Academic Session 2016_17\n• support possible to the recruiting companies. 3 Auditorium and lecture halls fully equipped with latest multimedia and Wi-Fi for pre-placement talks (PPTs), workshops etc. Facility of tele-conferencing, video-conferencing and online interviews. Seminar and conference rooms for group discussions and personal interviews. In-campus accommodation with modern facilities in the guest house for the recruiting panel. Complete assistance by the student co-ordinators at each level of placement process. Highly motivated and experienced staff to synchronize the whole process. PLACEMENT PROCEDURE 4 The placement season begins in the month of August and goes up till June of the following year Invitations with the relevant information are sent to various organisations by the Placement Cell The interested organisations are requested to share the relevant\n• 4, 2025 Notification and time slots for Mid Semester Exam-II for Nov./Dec.-2025 Examination Session. November 3, 2025 Handbook of Information 2025-26\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Placement Statistics – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/placement-statistics/",
+            "score": 0.685117992975191,
+            "score_type": "similarity",
+            "content_preview": "Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic S..."
+          },
+          {
+            "title": "Training & Placement Brochure 2023-24.cdr",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf",
+            "score": 0.5748246819283847,
+            "score_type": "similarity",
+            "content_preview": "support possible to the recruiting companies. 3 Auditorium and lecture halls fully equipped with latest multimedia and Wi-Fi for pre-placement talks (PPTs), workshops etc. Facility of tele-conferencin..."
+          },
+          {
+            "title": "Announcements – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/category/announcements/",
+            "score": 0.571817019682529,
+            "score_type": "similarity",
+            "content_preview": "4, 2025 Notification and time slots for Mid Semester Exam-II for Nov./Dec.-2025 Examination Session. November 3, 2025 Handbook of Information 2025-26"
+          },
+          {
+            "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+            "score": 0.5607905209471966,
+            "score_type": "similarity",
+            "content_preview": "Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skill..."
+          },
+          {
+            "title": "Placement-Policy_F.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/04/Placement-Policy_F.pdf",
+            "score": 0.5324312024723125,
+            "score_type": "similarity",
+            "content_preview": "To Understand and adhere to the institute placement policy; 2. Providing all necessary and relevant information to the Training & Placement cell as and when required and in a time-bound manner; 3. Kee..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Placement Statistics – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/placement-statistics/\nRelevance Score: 0.685\nContent: Placement Statistics – National Institute of Technology, Kurukshetra Placement Statistics Academic Session 2024-25 Academic Session 2023-24 Academic Session 2022-23 Academic Session 2021-22 Academic Session 2020-21 FN Academic-Session-2019-20 FN Academic Session 2018-19 FN Academic Session 2018_19 Academic Session 2017_18 Academic Session 2017-18 FN Academic Session 2016_17\n--------------------------------------------------\n\n[Source 2]\nTitle: Training & Placement Brochure 2023-24.cdr\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf\nRelevance Score: 0.575\nContent: support possible to the recruiting companies. 3 Auditorium and lecture halls fully equipped with latest multimedia and Wi-Fi for pre-placement talks (PPTs), workshops etc. Facility of tele-conferencing, video-conferencing and online interviews. Seminar and conference rooms for group discussions and personal interviews. In-campus accommodation with modern facilities in the guest house for the recruiting panel. Complete assistance by the student co-ordinators at each level of placement process. Highly motivated and experienced staff to synchronize the whole process. PLACEMENT PROCEDURE 4 The placement season begins in the month of August and goes up till June of the following year Invitations with the relevant information are sent to various organisations by the Placement Cell The interested organisations are requested to share the relevant\n--------------------------------------------------\n\n[Source 3]\nTitle: Announcements – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/category/announcements/\nRelevance Score: 0.572\nContent: 4, 2025 Notification and time slots for Mid Semester Exam-II for Nov./Dec.-2025 Examination Session. November 3, 2025 Handbook of Information 2025-26\n--------------------------------------------------\n\n[Source 4]\nTitle: Microsoft Word - HANDBOOK 2024-2025-F\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf\nRelevance Score: 0.561\nContent: Qualities (ECLQ-2023) during June 26- 30, 2023. 02. Nurturing and Testing of Employability and Entrepreneurship Skills (NTEES-2023) during October 03-07, 2023. 03. Attitude, Behaviour and Career Skills for Entrepreneurship and Professional Development (ABCS-2024) during March 04-08, 2024 for the students. Campus Placement The T&P Cell of the Institute liaises with various industrial establishments and corporate houses to facilitate recruitment of graduating students. Placement record of the institute is remarkable. Leading National, International Organizations and PSU’s like BPCL, EIL, BEML visited the institution for placement. Major recruiters are Microsoft India, Google, Adobe Systems, Salesforce, Expedia Group, Winzo Games, Texas Instrumentation, SAP labs, Wells Fargo Synopsys, Brahmos Aerospace, American Express and many more. In the current academic year 2023-2024, till now more\n--------------------------------------------------\n\n[Source 5]\nTitle: Placement-Policy_F.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/04/Placement-Policy_F.pdf\nRelevance Score: 0.532\nContent: To Understand and adhere to the institute placement policy; 2. Providing all necessary and relevant information to the Training & Placement cell as and when required and in a time-bound manner; 3. Keep their conduct to the highest level possible of the professional standards and not detrimental to the goodwill of the training & placement cell, institute, and/or the company; 4. Attending mandatory sessions as declared by the Training & Placement cell regarding skill enhancement/ briefing related to placement and internship; 5. Attending mandatory sessions as declared by the company offering placement and internship 4.0 Placement Process The placement process for the session shall begin in July/August every year. The process flow for the typical placement/internship shall be as follows:\n--------------------------------------------------\n"
+    },
+    {
+      "id": 3,
+      "query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+      "retrieved": [
+        {
+          "id": 463,
+          "url": "https://nitkkr.ac.in/department-energy-science-and-engineering/",
+          "title": "Department Energy Science and Engineering – National Institute of Technology, Kurukshetra",
+          "chunk_text": "1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Colleges were unified by a common entrance exam. Therefore, REC Kurukshetra was renamed to National Institute of Technology under the NIT Act and was given a Deemed University status. Rankings Engineering rankings Engineering – India NIRF (2023) 58 NIRF (2024) 81 NITKKR is ranked 81st among the engineering colleges of India by National Institutional Ranking Framework (NIRF) in 2024. Prof. Ashwani Kumar, Head of the Department Department of Energy Science and Engineering (ES&E) Message: On behalf of the Department of Energy Science and Engineering, I heartly welcome the students who",
+          "source_file": "extracted_text\\_department-energy-science-and-engineering_.txt",
+          "similarity_score": 0.6652404842929612,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?"
+        },
+        {
+          "id": 2808,
+          "url": "https://nitkkr.ac.in/nirf/",
+          "title": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra",
+          "chunk_text": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The institute ranked 85st in the engineering category NIRF-2025 Certificate NITKKR 2025-ENGG NITKKR 2025 SDG NITKKR 2025 Overall NIRF 2024 The institute ranked 81st in the engineering category. NIRF-2024 Certificate NITKKR Overall 2024 DCS NITKKR ENGG 2024 DCS NIRF 2023 The institute ranked 58th in the engineering category. NIRF-2023 Certificate NIRF-2023 DCS NIRF 2022 The institute ranked 50th in the engineering category. NIRF 2022 Certificate NIRF- 2022 DCS NIRF 2021 The institute ranked 44th in the engineering category. NIRF 2021 Certificate NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020",
+          "source_file": "extracted_text\\_nirf_.txt",
+          "similarity_score": 0.6298627617405178,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?"
+        },
+        {
+          "id": 3559,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2022/03/Brochure_SCOE_NIT_KKR-19012021.pdf",
+          "title": "NIT_K_16page_18_sep2020",
+          "chunk_text": "design to real part production. The Centre will enable the young engineers to get an access to the benchmark technologies in the field of Automotive, Industrial automation, Industrial machinery, Aerospace, Robotics, Defense and Energy Saving. The aspired target undertaken by NIT Kurukshetra is definitely dynamic but is surely achievable and will be a breakthrough in generating best-in-class workforce with better employability in the global marketplace. Dr. Satish Kumar Director | NIT Kurukshetra 02 NATIONAL INSTITUTE OF TECHNOLOGY KURUKSHETRA National Institute of Technology Kurukshetra - an Institution of National Importance is a premier technical higher education institution of the country. The Institute is presently running 7 B.Tech., 20 M.Tech., MBA, MCA and Ph.D. programmes in all major areas of engineering, technology,",
+          "source_file": "extracted_text\\_wp-content_uploads_2022_03_Brochure_SCOE_NIT_KKR-19012021.pdf.txt",
+          "similarity_score": 0.6185777709674591,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?"
+        },
+        {
+          "id": 4058,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+          "title": "FINAL HANDBOOK 2023-2024.docx",
+          "chunk_text": "0 0 25 GRAND TOTAL 182 46 120 67 33 10 2 7 4 2 473 Institute scholarship shall be available to only GATE qualified candidates at the time of admission. NIT KURUKSHETRA 21 1.2 Through Direct Admission The Institute offers admissions directly through Institute level counseling in the academic session 2023-24 on Sponsored seats for all branches and specialization (Table 2). Table 2: Seat Matrix Sponsored seats (2023) M.Tech. Programmes Deptt./ School M.Tech. Programme O P EWS OBC SC ST OP PWD EWS PWD OBC PWD SC PWD ST PWD Total Civil Engg. Environmental Engg. 2 0 1 1 1 0 0 0 0 0 5 Geotechnical Engg. 2 0 1 1 0 0 1 0 0 0 5",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_01_FINAL-HANDBOOK-2023-2024.pdf.txt",
+          "similarity_score": 0.6160003677522947,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?"
+        },
+        {
+          "id": 4526,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf",
+          "title": "Training & Placement Brochure 2023-24.cdr",
+          "chunk_text": "2023-24 PLACEMENT BROCHURE NIT KURUKSHETRA Institution of National Importance DIRECTOR'S DESK I National Institute of Technology Kurukshetra, an institute of National Importance, has entered into 60th years of its existence, and celebrating the Diamond Jubilee Year starting from 01.07.2022. Needless to say, our success stays sans boundaries, with a strong 40000 + Alumni dotting the World map serving in various capacities, building business establishments and entrepreneurs in their own right. NIT Kurukshetra stands 44th at NIRF ranking and at the 8th position among 31 NITs. Established in 1963, NIT Kurukshetra is an institution of national importance that nurtures it's students in their overall technical and personality development. NIT Kurukshetra has a rich tradition of pursuing excellence and has continually reinvented",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_04_Training-Placement-Brochure-2023-24.pdf.txt",
+          "similarity_score": 0.6104650193893012,
+          "matched_query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?"
+        }
+      ],
+      "answer": {
+        "query": "What is the NIRF 2025 engineering rank of NIT Kurukshetra?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'What is the NIRF 2025 engineering rank of NIT Kurukshetra?':\n\n• 1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Colleges were unified by a common entrance exam. Therefore, REC Kurukshetra was renamed to National Institute of Technology under the NIT Act and was given a Deemed University status. Rankings Engineering rankings Engineering – India NIRF (2023) 58 NIRF (2024) 81 NITKKR is ranked 81st among the engineering colleges of India by National Institutional Ranking Framework (NIRF) in 2024. Prof. Ashwani Kumar, Head of the Department Department of Energy Science and Engineering (ES&E) Message: On behalf of the Department of Energy Science and Engineering, I heartly welcome the students who\n• NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The institute ranked 85st in the engineering category NIRF-2025 Certificate NITKKR 2025-ENGG NITKKR 2025 SDG NITKKR 2025 Overall NIRF 2024 The institute ranked 81st in the engineering category. NIRF-2024 Certificate NITKKR Overall 2024 DCS NITKKR ENGG 2024 DCS NIRF 2023 The institute ranked 58th in the engineering category. NIRF-2023 Certificate NIRF-2023 DCS NIRF 2022 The institute ranked 50th in the engineering category. NIRF 2022 Certificate NIRF- 2022 DCS NIRF 2021 The institute ranked 44th in the engineering category. NIRF 2021 Certificate NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020\n• design to real part production. The Centre will enable the young engineers to get an access to the benchmark technologies in the field of Automotive, Industrial automation, Industrial machinery, Aerospace, Robotics, Defense and Energy Saving. The aspired target undertaken by NIT Kurukshetra is definitely dynamic but is surely achievable and will be a breakthrough in generating best-in-class workforce with better employability in the global marketplace. Dr. Satish Kumar Director | NIT Kurukshetra 02 NATIONAL INSTITUTE OF TECHNOLOGY KURUKSHETRA National Institute of Technology Kurukshetra - an Institution of National Importance is a premier technical higher education institution of the country. The Institute is presently running 7 B.Tech., 20 M.Tech., MBA, MCA and Ph.D. programmes in all major areas of engineering, technology,\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Department Energy Science and Engineering – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/department-energy-science-and-engineering/",
+            "score": 0.6652404842929612,
+            "score_type": "similarity",
+            "content_preview": "1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Coll..."
+          },
+          {
+            "title": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/nirf/",
+            "score": 0.6298627617405178,
+            "score_type": "similarity",
+            "content_preview": "NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The ins..."
+          },
+          {
+            "title": "NIT_K_16page_18_sep2020",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2022/03/Brochure_SCOE_NIT_KKR-19012021.pdf",
+            "score": 0.6185777709674591,
+            "score_type": "similarity",
+            "content_preview": "design to real part production. The Centre will enable the young engineers to get an access to the benchmark technologies in the field of Automotive, Industrial automation, Industrial machinery, Aeros..."
+          },
+          {
+            "title": "FINAL HANDBOOK 2023-2024.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+            "score": 0.6160003677522947,
+            "score_type": "similarity",
+            "content_preview": "0 0 25 GRAND TOTAL 182 46 120 67 33 10 2 7 4 2 473 Institute scholarship shall be available to only GATE qualified candidates at the time of admission. NIT KURUKSHETRA 21 1.2 Through Direct Admission ..."
+          },
+          {
+            "title": "Training & Placement Brochure 2023-24.cdr",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf",
+            "score": 0.6104650193893012,
+            "score_type": "similarity",
+            "content_preview": "2023-24 PLACEMENT BROCHURE NIT KURUKSHETRA Institution of National Importance DIRECTOR'S DESK I National Institute of Technology Kurukshetra, an institute of National Importance, has entered into 60th..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Department Energy Science and Engineering – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/department-energy-science-and-engineering/\nRelevance Score: 0.665\nContent: 1963 as a joint enterprise of the Government of India and the Government of Punjab, India as the Regional Engineering College, Kurukshetra (REC Kurukshetra). In 2002, all the Regional Engineering Colleges were unified by a common entrance exam. Therefore, REC Kurukshetra was renamed to National Institute of Technology under the NIT Act and was given a Deemed University status. Rankings Engineering rankings Engineering – India NIRF (2023) 58 NIRF (2024) 81 NITKKR is ranked 81st among the engineering colleges of India by National Institutional Ranking Framework (NIRF) in 2024. Prof. Ashwani Kumar, Head of the Department Department of Energy Science and Engineering (ES&E) Message: On behalf of the Department of Energy Science and Engineering, I heartly welcome the students who\n--------------------------------------------------\n\n[Source 2]\nTitle: NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/nirf/\nRelevance Score: 0.630\nContent: NIRF (National Institutional Ranking Framework) – National Institute of Technology, Kurukshetra NIRF (National Institutional Ranking Framework) Year Result NIRF Certificate Data File NIRF 2025 The institute ranked 85st in the engineering category NIRF-2025 Certificate NITKKR 2025-ENGG NITKKR 2025 SDG NITKKR 2025 Overall NIRF 2024 The institute ranked 81st in the engineering category. NIRF-2024 Certificate NITKKR Overall 2024 DCS NITKKR ENGG 2024 DCS NIRF 2023 The institute ranked 58th in the engineering category. NIRF-2023 Certificate NIRF-2023 DCS NIRF 2022 The institute ranked 50th in the engineering category. NIRF 2022 Certificate NIRF- 2022 DCS NIRF 2021 The institute ranked 44th in the engineering category. NIRF 2021 Certificate NIRF-2021DCS NIRF 2020 The institute ranked 40th in the engineering category. NIRF 2020 Results NIRF-2020\n--------------------------------------------------\n\n[Source 3]\nTitle: NIT_K_16page_18_sep2020\nURL: https://nitkkr.ac.in/wp-content/uploads/2022/03/Brochure_SCOE_NIT_KKR-19012021.pdf\nRelevance Score: 0.619\nContent: design to real part production. The Centre will enable the young engineers to get an access to the benchmark technologies in the field of Automotive, Industrial automation, Industrial machinery, Aerospace, Robotics, Defense and Energy Saving. The aspired target undertaken by NIT Kurukshetra is definitely dynamic but is surely achievable and will be a breakthrough in generating best-in-class workforce with better employability in the global marketplace. Dr. Satish Kumar Director | NIT Kurukshetra 02 NATIONAL INSTITUTE OF TECHNOLOGY KURUKSHETRA National Institute of Technology Kurukshetra - an Institution of National Importance is a premier technical higher education institution of the country. The Institute is presently running 7 B.Tech., 20 M.Tech., MBA, MCA and Ph.D. programmes in all major areas of engineering, technology,\n--------------------------------------------------\n\n[Source 4]\nTitle: FINAL HANDBOOK 2023-2024.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf\nRelevance Score: 0.616\nContent: 0 0 25 GRAND TOTAL 182 46 120 67 33 10 2 7 4 2 473 Institute scholarship shall be available to only GATE qualified candidates at the time of admission. NIT KURUKSHETRA 21 1.2 Through Direct Admission The Institute offers admissions directly through Institute level counseling in the academic session 2023-24 on Sponsored seats for all branches and specialization (Table 2). Table 2: Seat Matrix Sponsored seats (2023) M.Tech. Programmes Deptt./ School M.Tech. Programme O P EWS OBC SC ST OP PWD EWS PWD OBC PWD SC PWD ST PWD Total Civil Engg. Environmental Engg. 2 0 1 1 1 0 0 0 0 0 5 Geotechnical Engg. 2 0 1 1 0 0 1 0 0 0 5\n--------------------------------------------------\n\n[Source 5]\nTitle: Training & Placement Brochure 2023-24.cdr\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/04/Training-Placement-Brochure-2023-24.pdf\nRelevance Score: 0.610\nContent: 2023-24 PLACEMENT BROCHURE NIT KURUKSHETRA Institution of National Importance DIRECTOR'S DESK I National Institute of Technology Kurukshetra, an institute of National Importance, has entered into 60th years of its existence, and celebrating the Diamond Jubilee Year starting from 01.07.2022. Needless to say, our success stays sans boundaries, with a strong 40000 + Alumni dotting the World map serving in various capacities, building business establishments and entrepreneurs in their own right. NIT Kurukshetra stands 44th at NIRF ranking and at the 8th position among 31 NITs. Established in 1963, NIT Kurukshetra is an institution of national importance that nurtures it's students in their overall technical and personality development. NIT Kurukshetra has a rich tradition of pursuing excellence and has continually reinvented\n--------------------------------------------------\n"
+    },
+    {
+      "id": 4,
+      "query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+      "retrieved": [
+        {
+          "id": 8606,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/09/Data-to-decisions.pdf",
+          "title": "Data to decisions.docx",
+          "chunk_text": "B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Mayank Dave Coordinators Dr. Banhi Sanyal Dr. Punit Kumar Important Dates Last date of Registration: Sept. 28,",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_09_Data-to-decisions.pdf.txt",
+          "similarity_score": 0.5768094572291856,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?"
+        },
+        {
+          "id": 9481,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf",
+          "title": "HANDBOOK-2025-26-Final.pdf",
+          "chunk_text": "with state-of-art education & research. NIT KURUKSHETRA 83 MISSION M-1: To create a platform for education, research and development by providing sound theoretical knowledge and practical skills in Computer Engineering and Information Technology. M-2: To produce motivated professional technocrats capable of generating solutions for industry and society. M-3: To develop the ability to work ethically at individual and team level and be responsive towards socio-economic needs. COURSES OFFERED B.Tech. Programmes The department started offering B.Tech. Computer Engineering programme in 1987 with an intake of 30 students. However, the present intake is 120. The department has also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_11_HANDBOOK-2025-26-Final.pdf.txt",
+          "similarity_score": 0.575893531402184,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?"
+        },
+        {
+          "id": 9482,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf",
+          "title": "HANDBOOK-2025-26-Final.pdf",
+          "chunk_text": "with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence and Machine Learning with intake of 60 students. In 2024 department started B.Tech program in Artificial Intelligence and Data Science with intake of 60 students. 100% eligible students are placed through campus placements. Our students are employed in various big shot and reputed IT companies like Google-USA, Amazon, Adobe, Flipkart, Microsoft, CodeNations, IBM, Zomato, DRDO, Cisco, Yahoo, CDOT, MakeMyTrip, Oracle, Philips, MAQ, HP, Samsung, Nomura, SAP Labs, Drishti Software, ST-Microelectronics, Cap- Gemini, Ericsson, Aricent, Amdocs, Impeutus, Snapdeal, etc. Students of the department have an official technical society called Techno byte, which organizes several technical and academic programmes round the year for the students. M. Tech.",
+          "source_file": "extracted_text\\_wp-content_uploads_2025_11_HANDBOOK-2025-26-Final.pdf.txt",
+          "similarity_score": 0.5738400965579478,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?"
+        },
+        {
+          "id": 7399,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+          "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+          "chunk_text": "Rourkela) Dr. Vaibhav Agarwal PhD (IIITM | Gwalior) Dr. Amandeep Kaur PhD (TIET | Patiala) Dr. Puneet Saini PhD (IIITDM | Jabalpur) B.Tech. Programmes The department started offering B.Tech. Computer Engineering programme in 1987 with an intake of 30 students. However, the present intake is 120. The department has also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence and Machine Learning with intake of 60 students. 100% eligible students are placed through campus placements. Our students are employed in various big shot and reputed IT companies like Google-USA, Amazon, Adobe, Flipkart, Microsoft, CodeNations, IBM, Zomato, DRDO, Cisco, Yahoo, CDOT, MakeMyTrip, Oracle, Philips, MAQ, HP,",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_12_Handbook-of-Information-2024-25.pdf.txt",
+          "similarity_score": 0.5658029421778894,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?"
+        },
+        {
+          "id": 392,
+          "url": "https://nitkkr.ac.in/computer-engg/",
+          "title": "Computer Engineering – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. Department also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence, data science and machine learning. By",
+          "source_file": "extracted_text\\_computer-engg_.txt",
+          "similarity_score": 0.5590970876572101,
+          "matched_query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?"
+        }
+      ],
+      "answer": {
+        "query": "When did the Computer Engineering department start the B.Tech programme and what was the initial intake?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'When did the Computer Engineering department start the B.Tech programme and what was the initial intake?':\n\n• B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Mayank Dave Coordinators Dr. Banhi Sanyal Dr. Punit Kumar Important Dates Last date of Registration: Sept. 28,\n• with state-of-art education & research. NIT KURUKSHETRA 83 MISSION M-1: To create a platform for education, research and development by providing sound theoretical knowledge and practical skills in Computer Engineering and Information Technology. M-2: To produce motivated professional technocrats capable of generating solutions for industry and society. M-3: To develop the ability to work ethically at individual and team level and be responsive towards socio-economic needs. COURSES OFFERED B.Tech. Programmes The department started offering B.Tech. Computer Engineering programme in 1987 with an intake of 30 students. However, the present intake is 120. The department has also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence\n• with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence and Machine Learning with intake of 60 students. In 2024 department started B.Tech program in Artificial Intelligence and Data Science with intake of 60 students. 100% eligible students are placed through campus placements. Our students are employed in various big shot and reputed IT companies like Google-USA, Amazon, Adobe, Flipkart, Microsoft, CodeNations, IBM, Zomato, DRDO, Cisco, Yahoo, CDOT, MakeMyTrip, Oracle, Philips, MAQ, HP, Samsung, Nomura, SAP Labs, Drishti Software, ST-Microelectronics, Cap- Gemini, Ericsson, Aricent, Amdocs, Impeutus, Snapdeal, etc. Students of the department have an official technical society called Techno byte, which organizes several technical and academic programmes round the year for the students. M. Tech.\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Data to decisions.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/09/Data-to-decisions.pdf",
+            "score": 0.5768094572291856,
+            "score_type": "similarity",
+            "content_preview": "B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 20..."
+          },
+          {
+            "title": "HANDBOOK-2025-26-Final.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf",
+            "score": 0.575893531402184,
+            "score_type": "similarity",
+            "content_preview": "with state-of-art education & research. NIT KURUKSHETRA 83 MISSION M-1: To create a platform for education, research and development by providing sound theoretical knowledge and practical skills in Co..."
+          },
+          {
+            "title": "HANDBOOK-2025-26-Final.pdf",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf",
+            "score": 0.5738400965579478,
+            "score_type": "similarity",
+            "content_preview": "with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence and Machine Learning with intake of 60 students. In 2024 department started B.Tech program in A..."
+          },
+          {
+            "title": "Microsoft Word - HANDBOOK 2024-2025-F",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf",
+            "score": 0.5658029421778894,
+            "score_type": "similarity",
+            "content_preview": "Rourkela) Dr. Vaibhav Agarwal PhD (IIITM | Gwalior) Dr. Amandeep Kaur PhD (TIET | Patiala) Dr. Puneet Saini PhD (IIITDM | Jabalpur) B.Tech. Programmes The department started offering B.Tech. Computer ..."
+          },
+          {
+            "title": "Computer Engineering – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/computer-engg/",
+            "score": 0.5590970876572101,
+            "score_type": "similarity",
+            "content_preview": "Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Data to decisions.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/09/Data-to-decisions.pdf\nRelevance Score: 0.577\nContent: B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. The department also started a B.Tech programme in Information Technology (IT) in 2006 with the present intake of 140 students. The Department is offering a new undergraduate program from the 2023-24 academic session in AI & ML. The department is running four B. Tech Programs i) Computer Engineering; ii) Information Technology; iii) Artificial Intelligence & Machine Learning (AI & ML); iv) Artificial Intelligence & Data Science. Chief Patron Prof. B V Ramana Reddy, Director, NITKKR Patron Prof. A. K. Singh, HOD CSE, NITKKR Convener(s) Dr. Mayank Dave Coordinators Dr. Banhi Sanyal Dr. Punit Kumar Important Dates Last date of Registration: Sept. 28,\n--------------------------------------------------\n\n[Source 2]\nTitle: HANDBOOK-2025-26-Final.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf\nRelevance Score: 0.576\nContent: with state-of-art education & research. NIT KURUKSHETRA 83 MISSION M-1: To create a platform for education, research and development by providing sound theoretical knowledge and practical skills in Computer Engineering and Information Technology. M-2: To produce motivated professional technocrats capable of generating solutions for industry and society. M-3: To develop the ability to work ethically at individual and team level and be responsive towards socio-economic needs. COURSES OFFERED B.Tech. Programmes The department started offering B.Tech. Computer Engineering programme in 1987 with an intake of 30 students. However, the present intake is 120. The department has also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence\n--------------------------------------------------\n\n[Source 3]\nTitle: HANDBOOK-2025-26-Final.pdf\nURL: https://nitkkr.ac.in/wp-content/uploads/2025/11/HANDBOOK-2025-26-Final.pdf\nRelevance Score: 0.574\nContent: with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence and Machine Learning with intake of 60 students. In 2024 department started B.Tech program in Artificial Intelligence and Data Science with intake of 60 students. 100% eligible students are placed through campus placements. Our students are employed in various big shot and reputed IT companies like Google-USA, Amazon, Adobe, Flipkart, Microsoft, CodeNations, IBM, Zomato, DRDO, Cisco, Yahoo, CDOT, MakeMyTrip, Oracle, Philips, MAQ, HP, Samsung, Nomura, SAP Labs, Drishti Software, ST-Microelectronics, Cap- Gemini, Ericsson, Aricent, Amdocs, Impeutus, Snapdeal, etc. Students of the department have an official technical society called Techno byte, which organizes several technical and academic programmes round the year for the students. M. Tech.\n--------------------------------------------------\n\n[Source 4]\nTitle: Microsoft Word - HANDBOOK 2024-2025-F\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/12/Handbook-of-Information-2024-25.pdf\nRelevance Score: 0.566\nContent: Rourkela) Dr. Vaibhav Agarwal PhD (IIITM | Gwalior) Dr. Amandeep Kaur PhD (TIET | Patiala) Dr. Puneet Saini PhD (IIITDM | Jabalpur) B.Tech. Programmes The department started offering B.Tech. Computer Engineering programme in 1987 with an intake of 30 students. However, the present intake is 120. The department has also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 60 students. In 2023 department started B.Tech program in Artificial Intelligence and Machine Learning with intake of 60 students. 100% eligible students are placed through campus placements. Our students are employed in various big shot and reputed IT companies like Google-USA, Amazon, Adobe, Flipkart, Microsoft, CodeNations, IBM, Zomato, DRDO, Cisco, Yahoo, CDOT, MakeMyTrip, Oracle, Philips, MAQ, HP,\n--------------------------------------------------\n\n[Source 5]\nTitle: Computer Engineering – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/computer-engg/\nRelevance Score: 0.559\nContent: Computer Engineering – National Institute of Technology, Kurukshetra Computer Engineering About Us The department started offering B.Tech. Programme in Computer Engineering in 1987 with initial intake of 30 students and subsequently raised to 210. Department also started B.Tech programme in Information Technology (IT) in 2006 with present intake of 140 students. Department of Computer Engineering is offering a new undergraduate program from the 2023-24 academic session in Artificial Intelligence & Machine Learning (AI & ML) with an intake of 60. The curriculum of the B.Tech. program in AI&ML emphasizes the foundations of computational mathematics as well as key areas of computer science, while also incorporating fundamental concepts and the latest advancements in artificial intelligence, data science and machine learning. By\n--------------------------------------------------\n"
+    },
+    {
+      "id": 5,
+      "query": "When was the Central Library set up?",
+      "retrieved": [
+        {
+          "id": 2690,
+          "url": "https://nitkkr.ac.in/library/",
+          "title": "Central Library – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra has a very spacious library with a good collection of documents, which includes text and reference books, CD-ROMs, and a large number of print and online journals and e-books. With its growing resources, space, and services, the library caters to the needs of faculty, researchers, scholars, and students. Library Collection (as on 31.03.2025) Library Books 57877 Book Bank 82813 Back Sets 7097 Standards 10097 CDs/DVDs 855 e-Books 12272 Thesis 6355 Total Documents 177366 Total Floor Area & Reading Space : The Library is a growing organism. To meet all the requirements,",
+          "source_file": "extracted_text\\_library_.txt",
+          "similarity_score": 0.5090388813073268,
+          "matched_query": "When was the Central Library set up?"
+        },
+        {
+          "id": 2692,
+          "url": "https://nitkkr.ac.in/library/",
+          "title": "Central Library – National Institute of Technology, Kurukshetra",
+          "chunk_text": "Circulation All Working Days 08.30 AM to 05:30 PM Saturdays & Holidays 09.00 AM to 05.00 PM Library Facilities Library Automation System, Web-OPAC, and Circulation: The library is providing automated services in all sections of the library using KOHA software. All the books are bar-coded, and members are also given Bar-Coded membership cards for smooth circulation of documents in the library. The database of the library is updated regularly, and readers can search the documents using : Web-OPAC (Online Public Access Catalogue) at: http://172.16.101.63 Audio-Video Center: The library has a fully air-conditioned audio-visual centre for seminars, conferences, guest lectures, user awareness programs, etc. with a seating capacity of 100 participants. It is also equipped with a videoconferencing facility. Library Automation",
+          "source_file": "extracted_text\\_library_.txt",
+          "similarity_score": 0.4663347450407299,
+          "matched_query": "When was the Central Library set up?"
+        },
+        {
+          "id": 4244,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+          "title": "FINAL HANDBOOK 2023-2024.docx",
+          "chunk_text": "The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 106 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_01_FINAL-HANDBOOK-2023-2024.pdf.txt",
+          "similarity_score": 0.46292237363295213,
+          "matched_query": "When was the Central Library set up?"
+        },
+        {
+          "id": 4237,
+          "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+          "title": "FINAL HANDBOOK 2023-2024.docx",
+          "chunk_text": "has reading facilities for 500 readers at a time and sufficient space for stacking of documents, digital Library and Audio-Visual Centre. The total area of the library is 36711 Sq. ft. Library Collection: Stock Total no. of books as on 31.03.2022 Added during 01.04.2022 to 31.03.2023 Total as on 31.03.2023 Books Library 53511 814 54325 Book Bank 79028 2231 81259 Total 132539 3045 135584 Other Documents Back Sets 7097 - 7097 Standards 10097 - 10097 CDs/Video Cassettes 832 - 832 e-Books 11822 450 12272 Thesis 6355 - 6355 Grand Total 168742 3495 172237 Library Hours Reading Facility : 24x7 Stack & Circulation, working days : 08:30 AM to 05:30 PM Saturday & Holidays : 09:00 AM to 05:00 PM Print",
+          "source_file": "extracted_text\\_wp-content_uploads_2024_01_FINAL-HANDBOOK-2023-2024.pdf.txt",
+          "similarity_score": 0.4624369432333091,
+          "matched_query": "When was the Central Library set up?"
+        },
+        {
+          "id": 2699,
+          "url": "https://nitkkr.ac.in/library/",
+          "title": "Central Library – National Institute of Technology, Kurukshetra",
+          "chunk_text": "has its own bindery, which binds library books, college reports and undertakes binding work for various departments and other section of the Institute. The Library is equipped with cutting, stitching, spiral binding & lamination machines. Library Membership & Loan privileges Students, Teachers, Research Scholars and Staff of the Institute are admitted as members of the library. Library membership forms can be obtained and submitted at the circulation counter in the library. The number of books that may be borrowed by each category of members and the period of loan is as under: Category of Members No. of Books Loan Period of Faculty 20 One Month Research Scholars 5 One Month PG 5 One Month UG 3 14 days Non-Teaching 5",
+          "source_file": "extracted_text\\_library_.txt",
+          "similarity_score": 0.462218166810755,
+          "matched_query": "When was the Central Library set up?"
+        }
+      ],
+      "answer": {
+        "query": "When was the Central Library set up?",
+        "response": "Based on the information from NIT Kurukshetra's website, here's what I found regarding 'When was the Central Library set up?':\n\n• Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra has a very spacious library with a good collection of documents, which includes text and reference books, CD-ROMs, and a large number of print and online journals and e-books. With its growing resources, space, and services, the library caters to the needs of faculty, researchers, scholars, and students. Library Collection (as on 31.03.2025) Library Books 57877 Book Bank 82813 Back Sets 7097 Standards 10097 CDs/DVDs 855 e-Books 12272 Thesis 6355 Total Documents 177366 Total Floor Area & Reading Space : The Library is a growing organism. To meet all the requirements,\n• Circulation All Working Days 08.30 AM to 05:30 PM Saturdays & Holidays 09.00 AM to 05.00 PM Library Facilities Library Automation System, Web-OPAC, and Circulation: The library is providing automated services in all sections of the library using KOHA software. All the books are bar-coded, and members are also given Bar-Coded membership cards for smooth circulation of documents in the library. The database of the library is updated regularly, and readers can search the documents using : Web-OPAC (Online Public Access Catalogue) at: http://172.16.101.63 Audio-Video Center: The library has a fully air-conditioned audio-visual centre for seminars, conferences, guest lectures, user awareness programs, etc. with a seating capacity of 100 participants. It is also equipped with a videoconferencing facility. Library Automation\n• The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 106 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for\n\nFor more detailed information, you can visit the official NIT Kurukshetra website.",
+        "sources": [
+          {
+            "title": "Central Library – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/library/",
+            "score": 0.5090388813073268,
+            "score_type": "similarity",
+            "content_preview": "Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra ..."
+          },
+          {
+            "title": "Central Library – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/library/",
+            "score": 0.4663347450407299,
+            "score_type": "similarity",
+            "content_preview": "Circulation All Working Days 08.30 AM to 05:30 PM Saturdays & Holidays 09.00 AM to 05.00 PM Library Facilities Library Automation System, Web-OPAC, and Circulation: The library is providing automated ..."
+          },
+          {
+            "title": "FINAL HANDBOOK 2023-2024.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+            "score": 0.46292237363295213,
+            "score_type": "similarity",
+            "content_preview": "The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic..."
+          },
+          {
+            "title": "FINAL HANDBOOK 2023-2024.docx",
+            "url": "https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf",
+            "score": 0.4624369432333091,
+            "score_type": "similarity",
+            "content_preview": "has reading facilities for 500 readers at a time and sufficient space for stacking of documents, digital Library and Audio-Visual Centre. The total area of the library is 36711 Sq. ft. Library Collect..."
+          },
+          {
+            "title": "Central Library – National Institute of Technology, Kurukshetra",
+            "url": "https://nitkkr.ac.in/library/",
+            "score": 0.462218166810755,
+            "score_type": "similarity",
+            "content_preview": "has its own bindery, which binds library books, college reports and undertakes binding work for various departments and other section of the Institute. The Library is equipped with cutting, stitching,..."
+          }
+        ],
+        "num_sources": 5
+      },
+      "context": "[Source 1]\nTitle: Central Library – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/library/\nRelevance Score: 0.509\nContent: Central Library – National Institute of Technology, Kurukshetra Central Library About Us The library, initially set up in 1965, has grown in size, collection, and services. Presently, NIT Kurukshetra has a very spacious library with a good collection of documents, which includes text and reference books, CD-ROMs, and a large number of print and online journals and e-books. With its growing resources, space, and services, the library caters to the needs of faculty, researchers, scholars, and students. Library Collection (as on 31.03.2025) Library Books 57877 Book Bank 82813 Back Sets 7097 Standards 10097 CDs/DVDs 855 e-Books 12272 Thesis 6355 Total Documents 177366 Total Floor Area & Reading Space : The Library is a growing organism. To meet all the requirements,\n--------------------------------------------------\n\n[Source 2]\nTitle: Central Library – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/library/\nRelevance Score: 0.466\nContent: Circulation All Working Days 08.30 AM to 05:30 PM Saturdays & Holidays 09.00 AM to 05.00 PM Library Facilities Library Automation System, Web-OPAC, and Circulation: The library is providing automated services in all sections of the library using KOHA software. All the books are bar-coded, and members are also given Bar-Coded membership cards for smooth circulation of documents in the library. The database of the library is updated regularly, and readers can search the documents using : Web-OPAC (Online Public Access Catalogue) at: http://172.16.101.63 Audio-Video Center: The library has a fully air-conditioned audio-visual centre for seminars, conferences, guest lectures, user awareness programs, etc. with a seating capacity of 100 participants. It is also equipped with a videoconferencing facility. Library Automation\n--------------------------------------------------\n\n[Source 3]\nTitle: FINAL HANDBOOK 2023-2024.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf\nRelevance Score: 0.463\nContent: The Library Book Bank is one of the richest Book Banks in the country. All B.Tech, M.Tech, MBA and MCA students are given 6-8 books for a full semester from Book Bank. NIT KURUKSHETRA 105 Reprographic Facilities A contractor is appointed to provide the Reprographic Services to the readers. Reproduction from books, periodicals & other material is provided @ 50 paisa per copy. Binding The library has its own bindery. It is equipped with cutting, stitching, spiral binding and lamination machines. During the period under report, it bound and repaired 6508 Books, Institute reports and other binding works. NIT KURUKSHETRA 106 Central Workshop Principal Technical Officer Mr. Lalit Mehra Organization: Central Workshop is the central facility of the Institute for\n--------------------------------------------------\n\n[Source 4]\nTitle: FINAL HANDBOOK 2023-2024.docx\nURL: https://nitkkr.ac.in/wp-content/uploads/2024/01/FINAL-HANDBOOK-2023-2024.pdf\nRelevance Score: 0.462\nContent: has reading facilities for 500 readers at a time and sufficient space for stacking of documents, digital Library and Audio-Visual Centre. The total area of the library is 36711 Sq. ft. Library Collection: Stock Total no. of books as on 31.03.2022 Added during 01.04.2022 to 31.03.2023 Total as on 31.03.2023 Books Library 53511 814 54325 Book Bank 79028 2231 81259 Total 132539 3045 135584 Other Documents Back Sets 7097 - 7097 Standards 10097 - 10097 CDs/Video Cassettes 832 - 832 e-Books 11822 450 12272 Thesis 6355 - 6355 Grand Total 168742 3495 172237 Library Hours Reading Facility : 24x7 Stack & Circulation, working days : 08:30 AM to 05:30 PM Saturday & Holidays : 09:00 AM to 05:00 PM Print\n--------------------------------------------------\n\n[Source 5]\nTitle: Central Library – National Institute of Technology, Kurukshetra\nURL: https://nitkkr.ac.in/library/\nRelevance Score: 0.462\nContent: has its own bindery, which binds library books, college reports and undertakes binding work for various departments and other section of the Institute. The Library is equipped with cutting, stitching, spiral binding & lamination machines. Library Membership & Loan privileges Students, Teachers, Research Scholars and Staff of the Institute are admitted as members of the library. Library membership forms can be obtained and submitted at the circulation counter in the library. The number of books that may be borrowed by each category of members and the period of loan is as under: Category of Members No. of Books Loan Period of Faculty 20 One Month Research Scholars 5 One Month PG 5 One Month UG 3 14 days Non-Teaching 5\n--------------------------------------------------\n"
+    }
+  ]
+}
