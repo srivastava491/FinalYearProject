@@ -15,3 +15,7 @@ Source: `.claude/spec/implementing-design-patterns-01/SPEC_DESIGN_PATTERNS.md`. 
 11. Step 10, cleanup: delete the inlined template and `use_groq` branches in `rag_system.py` and update README, SETUP and WORKFLOW to match the repo. Final full parity run, plus `main.py stats`, `rag`, `update` and the Streamlit flow.
 12. Decisions I need from you: Option A or B for step 8, and whether the stale docs (README/SETUP/WORKFLOW mention a React/FastAPI app that isn't in the repo) are fixed in step 10 or left alone.
 13. Not touched: the bugs and smells in spec section 14 (other than the `remove_ids` bug above), new dependencies, and any behavior changes.
+
+## Status
+
+All steps (0 to 10) implemented on branch `implementing-design-patterns`. See section 15 of the spec for deviations. 50 unit, end-to-end and golden-parity tests pass.

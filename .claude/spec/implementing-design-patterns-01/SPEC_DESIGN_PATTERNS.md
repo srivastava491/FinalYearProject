@@ -689,3 +689,16 @@ Severity: **B** = bug, **S** = smell.
 | S12 | S | repo | About 7,500 generated files (`nitkkr_pages/`, `extracted_text/`, `__pycache__/`) are tracked in git. `requirements.txt` still lists `fastapi`/`uvicorn`. |
 | S13 | S | `README.md`, `SETUP.md`, `WORKFLOW.md` | They document a React `frontend/` and a FastAPI `backend/api.py` that do not exist in the repo. |
 | S14 | S | `rag_system.py:327-386` | `interactive_mode` calls `answer_query` with the default `k=10` but prints only the top 3 sources. |
+
+---
+
+## 15. Implementation notes (added after the work was done)
+
+- Step 8 used **Option B** (soft-delete): `update_document` no longer calls `remove_ids`; `search()` over-fetches by `ntotal - len(metadata)` and skips vectors without metadata. Old vectors stay in the index until the next full `embed`.
+- Step 0a (extra): `IndexHNSWFlat(dim, M=32)` -> `IndexHNSWFlat(dim, 32)` (bug B6).
+- `ModelRegistry.get_sentence_transformer` returns `None` only when `sentence-transformers` is missing. Any other load error still propagates, as it did before the refactor (the spec draft said "returns None on any failure").
+- Steps 4, 5 and 6 landed in one commit because they edit the same methods of `RAGSystem`; steps 7, 8 and 9 landed in one commit.
+- Mode C (Groq on) was never captured: the key in `.env` returns HTTP 401.
+- `RAGSystem.reranker` is a property with a setter (assigning `None` swaps in `NoOpReranker`), which `tests/golden/capture_baseline.py` relies on for Mode B.
+- Run the tests with `python -m unittest discover -s tests -t .` (the `-t .` puts the project root on the import path).
+- Not done / still open: everything in section 14 apart from B1 and B6; `.gitignore` is still UTF-16; `streamlit` is not installed in the dev environment, so the Streamlit UI was exercised through its underlying calls (`Config.validate_groq_config()` + `RAGSystem(...)` twice), not in a browser. `main.py` prints emoji and fails on cp1252 consoles unless `PYTHONIOENCODING=utf-8` is set (new smell S15).

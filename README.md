@@ -2,16 +2,12 @@
 
 A complete web scraping and Retrieval-Augmented Generation (RAG) system for the NIT Kurukshetra website. This system scrapes the website, extracts text content, generates vector embeddings, and provides an interactive question-answering interface powered by Groq LLM.
 
-## 🎨 New: Web Interface
+## Interfaces
 
-This project now includes a **modern React frontend** with a beautiful chat interface and a **FastAPI backend** for seamless integration!
+- **Command line**: `python main.py rag`
+- **Web UI**: `streamlit run streamlit_app.py`
 
-- 💻 **React Frontend**: Built with Vite, featuring a modern chat UI
-- 🚀 **FastAPI Backend**: RESTful API with automatic documentation
-- 📱 **Responsive Design**: Works on desktop, tablet, and mobile devices
-- 🎯 **Real-time Stats**: View system statistics in real-time
-
-See [SETUP.md](SETUP.md) for complete setup instructions.
+See [SETUP.md](SETUP.md) for setup and [WORKFLOW.md](WORKFLOW.md) for the architecture and design patterns.
 
 ## Features
 
@@ -46,26 +42,13 @@ pip install -r requirements.txt
 
 **Note**: Without Groq API key, the system will use template-based responses. With Groq, you get much more intelligent and contextual answers.
 
-## Quick Start with Web Interface
+## Quick Start
 
-1. **Set up backend** (see [SETUP.md](SETUP.md) for details):
-   ```bash
-   pip install -r requirements.txt
-   python main.py embed  # If not already done
-   cd backend
-   python api.py
-   ```
-
-2. **Set up frontend** (in a new terminal):
-   ```bash
-   cd frontend
-   npm install
-   npm run dev
-   ```
-
-3. **Open browser**: Visit `http://localhost:3000`
-
-For detailed setup instructions, see [SETUP.md](SETUP.md).
+```bash
+pip install -r requirements.txt
+python main.py embed            # if vector_store/ does not exist yet
+streamlit run streamlit_app.py  # or: python main.py rag
+```
 
 ## Usage (Command Line)
 
@@ -116,7 +99,14 @@ python main.py rag
 - **With Groq**: Intelligent, contextual responses
 - **Without Groq**: Template-based responses
 
-#### 4. System Statistics
+#### 4. Incremental updates
+
+```bash
+python main.py scrape --update-index              # re-embed only new/changed pages after a crawl
+python main.py update extracted_text/<file>.txt   # re-embed one file
+```
+
+#### 5. System Statistics
 
 ```bash
 python main.py stats
@@ -129,29 +119,24 @@ python main.py stats
 
 ```
 NIT_KKR_project/
-├── backend/
-│   └── api.py              # FastAPI backend server
-├── frontend/
-│   ├── src/
-│   │   ├── components/     # React components
-│   │   ├── services/       # API service layer
-│   │   └── ...
-│   └── package.json        # Frontend dependencies
-├── main.py                 # Main orchestration script
-├── scraper.py              # Web scraping module
-├── vector_embeddings.py    # Vector embedding generation
-├── rag_system.py           # RAG system implementation
-├── groq_llm.py            # Groq LLM service integration
-├── config.py              # Configuration management
-├── setup_groq.py          # Groq API setup script
-├── requirements.txt        # Python dependencies
-├── README.md              # This file
-├── SETUP.md               # Complete setup guide
-├── .env                   # Environment variables (create with setup_groq.py)
-├── nitkkr_pages/          # Scraped HTML pages
+├── main.py                 # CLI: scrape, embed, rag, full, stats, update
+├── scraper.py              # Web scraping (publishes page events)
+├── vector_embeddings.py    # Chunking, embeddings, FAISS index, incremental updates
+├── rag_system.py           # RAGSystem facade (answer_query, get_system_stats)
+├── groq_llm.py             # Groq client wrapper
+├── config.py               # Configuration
+├── streamlit_app.py        # Web UI
+├── setup_groq.py           # Groq API setup script
+├── rag/
+│   ├── models.py           # Cached model loader
+│   ├── events.py           # EventBus / PageEvent (Observer)
+│   ├── indexing.py         # IndexUpdater (re-embeds changed pages)
+│   ├── llm/                # LLMProvider strategy: Groq, Template, factory
+│   └── pipeline/           # Query expansion -> retrieval -> reranking stages
+├── tests/                  # Unit, end-to-end and golden-parity tests
+├── nitkkr_pages/           # Scraped HTML pages
 ├── extracted_text/         # Clean text files
-├── vector_store/           # FAISS index and metadata
-└── embeddings/             # Embedding files
+└── vector_store/           # FAISS index, metadata and manifest
 ```
 
 ## Configuration
