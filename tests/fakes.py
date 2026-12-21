@@ -58,3 +58,47 @@ class FakeGroqService:
         if self.fail:
             raise RuntimeError("groq down")
         return self.rag_response
+
+
+class FakeEmbeddingSystem:
+    """search(query, k) returns canned hits per query (copies, like the real one)."""
+
+    def __init__(self, hits: Dict[str, List[Dict]] = None) -> None:
+        self.hits = hits or {}
+        self.search_calls: List[tuple] = []
+        self.metadata = {0: {}}  # truthy: "vector store loaded"
+        self.manifest = {"f": [0]}
+
+    def load_vector_store(self) -> bool:
+        return True
+
+    def search(self, query: str, k: int = 5) -> List[Dict]:
+        self.search_calls.append((query, k))
+        return [dict(h) for h in self.hits.get(query, [])]
+
+    def get_stats(self) -> Dict:
+        return {"total_chunks": 1, "unique_documents": 1, "total_words": 3,
+                "average_chunk_length": 3.0, "next_chunk_id": 1,
+                "model_name": "fake", "embedding_dimension": 4}
+
+
+class FakeCrossEncoder:
+    """predict(pairs) scores by chunk text length unless a rule is given."""
+
+    def __init__(self, rule=None, fail: bool = False) -> None:
+        self.rule = rule or (lambda q, text: float(len(text)))
+        self.fail = fail
+        self.calls: List[list] = []
+
+    def predict(self, pairs):
+        self.calls.append(list(pairs))
+        if self.fail:
+            raise RuntimeError("predict failed")
+        return [self.rule(q, t) for q, t in pairs]
+
+
+def hit(chunk_id, text, score, **extra) -> Dict:
+    d = {"id": chunk_id, "url": f"http://u/{chunk_id}", "title": f"T{chunk_id}",
+         "chunk_text": text, "similarity_score": score}
+    d.update(extra)
+    return d
