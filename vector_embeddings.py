@@ -5,6 +5,8 @@ import logging
 from pathlib import Path
 from typing import Dict, List
 
+from rag.models import ModelRegistry
+
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
 
@@ -35,12 +37,11 @@ class VectorEmbeddingSystem:
         self.chunk_size = chunk_size
         self.chunk_overlap = chunk_overlap
 
-        if SENTENCE_TRANSFORMERS_AVAILABLE and SentenceTransformer is not None:
-            logger.info(f"Loading sentence transformer model: {model_name}")
-            self.model = SentenceTransformer(model_name)
+        # Loaded once per process through the shared registry (rag/models.py).
+        self.model = ModelRegistry.get_sentence_transformer(model_name)
+        if self.model is not None:
             self.dimension = self.model.get_sentence_embedding_dimension()
         else:
-            self.model = None
             self.dimension = 768
 
         if FAISS_AVAILABLE:

@@ -5,6 +5,7 @@ import logging
 from vector_embeddings import VectorEmbeddingSystem
 from groq_llm import GroqLLMService, create_groq_service
 from config import Config
+from rag.models import ModelRegistry
 import warnings
 
 # --- NEW IMPORT ---
@@ -58,17 +59,8 @@ class RAGSystem:
                 logger.warning(f"Failed to initialize Groq service: {e}. Falling back to template-based responses.")
                 self.use_groq = False
         
-        # --- NEW: Initialize Reranker ---
-        if RERANKER_AVAILABLE:
-            try:
-                # This is a lightweight but effective reranker
-                self.reranker = CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2')
-                logger.info("Loaded Cross-Encoder reranker model successfully.")
-            except Exception as e:
-                logger.warning(f"Could not load reranker model: {e}. Reranking will be disabled.")
-                self.reranker = None
-        else:
-            logger.warning("sentence-transformers not installed. Reranking will be disabled.")
+        # --- Reranker (loaded once per process via the shared registry) ---
+        self.reranker = ModelRegistry.get_cross_encoder()
         # --- END NEW: Reranker ---
             
         logger.info("RAG system initialized successfully")
