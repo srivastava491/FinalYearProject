@@ -60,16 +60,21 @@ def main():
 
     if Config.GROQ_API_KEY:
         rag_c = RAGSystem(use_groq=True)
-        if rag_c.use_groq:
+        service = rag_c.groq_service
+        if not (rag_c.use_groq and service and service.test_connection()):
+            print("Skipping Mode C: Groq is not usable (bad key, or the model in GROQ_MODEL is unavailable). "
+                  "Set a working GROQ_MODEL in .env and rerun.")
+        else:
             recorded = {}
-            orig = rag_c.generate_query_variations
+            llm = rag_c.llm
+            orig = llm.expand_query
 
             def spy(query, variation_count=3):
                 v = orig(query, variation_count)
                 recorded[query] = v
                 return v
 
-            rag_c.generate_query_variations = spy
+            llm.expand_query = spy   # the pipeline's expander calls the provider directly
             result["stats_C"] = clean(rag_c.get_system_stats())
             result["mode_C"] = run_mode(rag_c, queries)
             result["mode_C_expansions"] = recorded
