@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from rag.llm.groq_provider import GroqProvider
+from rag.llm.groq_provider import EXPANSION_MAX_TOKENS, GroqProvider
 from rag.llm.template_provider import TemplateProvider
 from tests.fakes import FakeGroqService
 
@@ -48,7 +48,7 @@ class GroqProviderTests(unittest.TestCase):
         out = GroqProvider(svc).expand_query("a", variation_count=3)
         self.assertEqual(out, ["a", "b", "c", "d"])
         call = svc.generate_calls[0]
-        self.assertEqual((call["max_tokens"], call["temperature"]), (128, 0.7))
+        self.assertEqual((call["max_tokens"], call["temperature"]), (EXPANSION_MAX_TOKENS, 0.7))
         self.assertIn("User Question: a", call["prompt"])
 
     def test_expand_failure_returns_original(self):

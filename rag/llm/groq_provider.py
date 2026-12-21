@@ -7,6 +7,11 @@ from rag.llm.template_provider import TemplateProvider
 
 logger = logging.getLogger(__name__)
 
+# Reasoning models (e.g. openai/gpt-oss-*) spend part of the budget on hidden reasoning, so 128 tokens
+# often left no visible output. The prompt still asks for a few short queries, so the extra budget is
+# only used when the model needs it.
+EXPANSION_MAX_TOKENS = 1024
+
 
 class GroqProvider(LLMProvider):
     name = "groq"
@@ -32,7 +37,7 @@ Return ONLY the queries separated by newlines. Do not include numbering or expla
 User Question: {query}"""
 
         try:
-            response = self.service.generate_response(prompt, max_tokens=128, temperature=0.7)
+            response = self.service.generate_response(prompt, max_tokens=EXPANSION_MAX_TOKENS, temperature=0.7)
             variations = [line.strip() for line in response.split("\n") if line.strip()]
 
             deduped: List[str] = []
